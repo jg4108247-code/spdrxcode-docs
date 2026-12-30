@@ -162,5 +162,8 @@ Explora todos nuestros recursos para FiveM organizados por **categoría**, con a
 </table>
 
 {% hint style="info" %}
-**Descarga directa de `sleepless_interact`:** [Repositorio en GitHub](https://github.com/Sleepless-Development/sleepless_interact) · [Última release ZIP](https://github.com/Sleepless-Development/sleepless_interact/releases/latest/download/sleepless_interact.zip) · [Docs oficiales](https://sleeplessdevelopment.dev/docs/interact)
+**Descargas directas gratuitas:**
+* **`Codeutils` (`v1.1.0`):** [Descargar ZIP](https://github.com/jg4108247-code/spdrxcode-docs/releases/latest/download/Codeutils.zip)
+* **`code_bridge` (`v1.2.9`):** [Descargar ZIP](https://github.com/jg4108247-code/spdrxcode-docs/releases/latest/download/code_bridge.zip)
+* **`sleepless_interact` (`v2.6.2`):** [GitHub](https://github.com/Sleepless-Development/sleepless_interact) · [Descargar ZIP](https://github.com/Sleepless-Development/sleepless_interact/releases/latest/download/sleepless_interact.zip) · [Docs oficiales](https://sleeplessdevelopment.dev/docs/interact)
 {% endhint %}

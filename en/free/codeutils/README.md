@@ -9,6 +9,12 @@ icon: toolbox
 
 Free centralized multi-framework utility resource (wrappers, 3D DUI, 3D disconnects, world tweaks, and RP actions). Required by spdrx_hud.
 
+{% hint style="success" %}
+**Free Direct Download:**
+* **Download `Codeutils.zip` (`v1.1.0`):** [https://github.com/jg4108247-code/spdrxcode-docs/releases/latest/download/Codeutils.zip](https://github.com/jg4108247-code/spdrxcode-docs/releases/latest/download/Codeutils.zip)
+* **Releases page:** [GitHub Releases](https://github.com/jg4108247-code/spdrxcode-docs/releases/tag/free-resources-v1.0.0)
+{% endhint %}
+
 ## Sections
 
 <table data-view="cards">

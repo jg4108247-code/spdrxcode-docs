@@ -3,7 +3,11 @@ description: "Requirements, server.cfg order, and installation for codeutils."
 icon: download
 ---
 
-# Installation — `codeutils`
+# Installation — `Codeutils`
+
+{% hint style="success" %}
+**Direct download:** [Download `Codeutils.zip` (`v1.1.0`)](https://github.com/jg4108247-code/spdrxcode-docs/releases/latest/download/Codeutils.zip) — extract the `Codeutils/` folder directly into your `resources/` directory.
+{% endhint %}
 
 ## `server.cfg` Order
 

@@ -5,6 +5,10 @@ icon: download
 
 # Installation — `code_bridge`
 
+{% hint style="success" %}
+**Direct download:** [Download `code_bridge.zip` (`v1.2.9`)](https://github.com/jg4108247-code/spdrxcode-docs/releases/latest/download/code_bridge.zip) — extract the `code_bridge/` folder directly into your `resources/` directory.
+{% endhint %}
+
 ## `server.cfg` Order
 
 ```cfg

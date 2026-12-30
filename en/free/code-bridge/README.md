@@ -9,6 +9,12 @@ icon: link
 
 Free multi-framework bridge with built-in NUI, ox_inventory drag-give, and wasabi_bridge (WSB) compatibility.
 
+{% hint style="success" %}
+**Free Direct Download:**
+* **Download `code_bridge.zip` (`v1.2.9`):** [https://github.com/jg4108247-code/spdrxcode-docs/releases/latest/download/code_bridge.zip](https://github.com/jg4108247-code/spdrxcode-docs/releases/latest/download/code_bridge.zip)
+* **Releases page:** [GitHub Releases](https://github.com/jg4108247-code/spdrxcode-docs/releases/tag/free-resources-v1.0.0)
+{% endhint %}
+
 ## Sections
 
 <table data-view="cards">
