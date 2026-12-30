@@ -1,37 +1,79 @@
 ---
-description: Documentación oficial en español de los recursos FiveM creados por Spdrx Group.
+description: "Centro oficial de documentación de Spdrx X Code Network para FiveM, organizado por categorías con guías, ítems, exports y recursos gratuitos."
 ---
 
-# Bienvenida — Spdrx Group
+# Spdrx X Code Network — Documentación Oficial
 
-Bienvenido a la documentación oficial de **Spdrx Group**. Aquí encontrarás guías de instalación, configuración, permisos, SQL, ítems, comandos, exports y solución de problemas para todos los scripts del paquete `unlocked`.
+Bienvenido al centro oficial de documentación de **Spdrx X Code Network**. Cada script está organizado por **categoría** y cuenta con sus propios apartados dedicados de **instalación**, **configuración**, **ítems** y **exports**.
 
-## Catálogo de Scripts
+{% hint style="success" %}
+**Nuevo orden por categorías:** usa el menú lateral izquierdo o los accesos rápidos de abajo para saltar directo al script que necesites. Todos los **recursos gratuitos (`Codeutils`, `code_bridge`, `sleepless_interact`)** viven en la sección **Free**.
+{% endhint %}
 
-| Script | Versión | Frameworks | Dependencias clave | Descripción |
-| :--- | :--- | :--- | :--- | :--- |
-| [spdrx_adminmenu](scripts/spdrx-adminmenu.md) | `1.0.0` | ESX / QB / Qbox / Standalone | `oxmysql`, `/onesync` | Panel staff con Duty Mode, reportes, roles, logs y 11 categorías |
-| [spdrx_anuncios](scripts/spdrx-anuncios.md) | `2.1.0` | ESX / QB / Qbox / Standalone | `oxmysql`, `ox_lib` | Estudio táctico de anuncios con 22 plantillas y permisos por trabajo |
-| [spdrx_appearance](scripts/spdrx-appearance.md) | `1.3.5` | ESX / QB / Qbox | `ox_lib`, `code_bridge`, `bl_sprites` | Editor de apariencia, tatuajes, outfits y menú de quitar ropa |
-| [spdrx_banking](scripts/spdrx-banking.md) | `2.1.0` | ESX / QB / Qbox | `ox_lib`, `oxmysql`, `ox_inventory` | Banca táctica, ATM animado, préstamos, cheques, app LB-Phone y `/bankadmin` |
-| [spdrx_chat](scripts/spdrx-chat.md) | `1.0.0` | ESX / QB / Qbox / OX / Standalone | — (`provide 'chat'`) | Chat RP con burbujas 3D, FX de escritura y `/me` automático de inventario |
-| [spdrx_chipeo](scripts/spdrx-chipeo.md) | `1.0.0` | ESX / QB / Qbox / Standalone | `ox_lib`, `oxmysql`, `ox_inventory`, `spdrx_chipeo_assets` | Audio vehicular, EQ paramétrico, USB, muros hidráulicos, LEDs y Medusas |
-| [spdrx_hud](scripts/spdrx-hud.md) | `3.0.2` | ESX / QB / Qbox / Standalone | `Codeutils` | HUD dual (`clasico`/`g6`), telemetría aérea, editor `/settings` y marcadores 3D |
-| [spdrx_medico](scripts/spdrx-medico.md) | `1.14.2` | ESX / QB / Qbox | `oxmysql`, `code_bridge`, `ox_lib` | Sistema médico avanzado con camillas, seguro, monitor ECG y Admin Studio |
-| [spdrx_multi](scripts/spdrx-multi.md) | `5.2.0-qbox` | Qbox (`qbx_core`) | `ox_lib`, `oxmysql`, `qbx_core`, `/onesync` | Loading screen + multicharacter unificados con slots por Discord |
-| [spdrx_org](scripts/spdrx-org.md) | `2.2.0` | ESX / QB / Qbox | `ox_lib`, `oxmysql`, `PolyZone` | Organizaciones, bandas, tablet, territorios, graffitis DUI, talleres y redadas |
-| [spdrx_radio](scripts/spdrx-radio.md) | `2.0.0` | QBCore (compat Qbox) | `qb-core`, `ox_lib`, `pma-voice` | Radio táctica con bolita GPS, contorno corporal, blips y pings |
-| [spdrx_safezones](scripts/spdrx-safezones.md) | `1.0.0` | Qbox (`qbx_core`) | `oxmysql`, `ox_lib`, `qbx_core` | Zonas seguras/generales en SQL con FreeCam poligonal y banners |
+## Antes de empezar
 
-## Dependencias y Assets
+| Guía | Qué incluye |
+| :--- | :--- |
+| **[Orden en `server.cfg` y dependencias](inicio-rapido/orden-server-cfg.md)** | Orden exacto de carga, matriz de dependencias y permisos ACE base |
+| **[Checklist de seguridad y producción](inicio-rapido/seguridad-y-produccion.md)** | Revisión de webhooks, identificadores admin, debug y rendimiento |
+| **[Soporte y FAQ](inicio-rapido/soporte.md)** | Preguntas frecuentes, SQL automático, idiomas y tickets de soporte |
 
-| Recurso | Versión | Tipo | Descripción |
+---
+
+## Catálogo por Categorías
+
+### Emergencias (911)
+
+| Script | Versión | Frameworks | Accesos directos |
 | :--- | :--- | :--- | :--- |
-| [code_bridge](dependencias/code-bridge.md) | `1.2.9` | Bridge | Puente multi-framework con compatibilidad `wasabi_bridge` y drag-give |
-| [Codeutils](dependencias/codeutils.md) | `1.1.0` | Utilidades | Módulo central de utilidades (requerido por `spdrx_hud`) |
-| [sleepless_interact](dependencias/sleepless-interact.md) | `2.6.2` | Interact / Target | Sistema DUI 3D compatible con `ox_target`, `qb-target`, `qtarget` e `interact` |
-| [spdrx_chipeo_assets](dependencias/spdrx-chipeo-assets.md) | `2.5.3` | Asset Pack | 25 modelos `.ydr`/`.ytd` y 9 animaciones hidráulicas `.ycd` para `spdrx_chipeo` |
+| **[spdrx_medico](emergencias-911/spdrx-medico/README.md)** | `1.14.2` | `Qbox` `QBCore` `ESX` | [Ítems (16)](emergencias-911/spdrx-medico/items.md) · [Exports y eventos](emergencias-911/spdrx-medico/exports.md) |
+
+### Ilegal y Organizaciones
+
+| Script | Versión | Frameworks | Accesos directos |
+| :--- | :--- | :--- | :--- |
+| **[spdrx_org](ilegal-y-organizaciones/spdrx-org/README.md)** | `2.2.0` | `Qbox` `QBCore` `ESX` | [Ítems (7)](ilegal-y-organizaciones/spdrx-org/items.md) · [Exports y eventos](ilegal-y-organizaciones/spdrx-org/exports.md) |
+
+### Economía y Banca
+
+| Script | Versión | Frameworks | Accesos directos |
+| :--- | :--- | :--- | :--- |
+| **[spdrx_banking](economia-y-banca/spdrx-banking/README.md)** | `2.1.0` | `Qbox` `QBCore` `ESX` | [Ítems (3)](economia-y-banca/spdrx-banking/items.md) · [Exports y callbacks](economia-y-banca/spdrx-banking/exports.md) |
+
+### Vehículos y Audio
+
+| Script | Versión | Frameworks | Accesos directos |
+| :--- | :--- | :--- | :--- |
+| **[spdrx_chipeo](vehiculos-y-audio/spdrx-chipeo/README.md)** | `1.0.0` | `Qbox` `QBCore` `ESX` `Standalone` | [Dependencias (`spdrx_chipeo_assets`)](vehiculos-y-audio/spdrx-chipeo/dependencias.md) · [Ítems (28)](vehiculos-y-audio/spdrx-chipeo/items.md) · [Exports y eventos](vehiculos-y-audio/spdrx-chipeo/exports.md) |
+
+### Administración y Seguridad
+
+| Script | Versión | Frameworks | Accesos directos |
+| :--- | :--- | :--- | :--- |
+| **[spdrx_adminmenu](administracion/spdrx-adminmenu/README.md)** | `1.0.0` | `Qbox` `QBCore` `ESX` `Standalone` | [Exports y RPC](administracion/spdrx-adminmenu/exports.md) |
+| **[spdrx_safezones](administracion/spdrx-safezones/README.md)** | `1.0.0` | `Qbox` | [Exports y eventos](administracion/spdrx-safezones/exports.md) |
+| **[spdrx_anuncios](administracion/spdrx-anuncios/README.md)** | `2.1.0` | `Qbox` `QBCore` `ESX` `Standalone` | [Exports y eventos](administracion/spdrx-anuncios/exports.md) |
+
+### Personaje, Interfaz y Comunicación
+
+| Script | Versión | Frameworks | Accesos directos |
+| :--- | :--- | :--- | :--- |
+| **[spdrx_multi](personaje-e-interfaz/spdrx-multi/README.md)** | `5.2.0-qbox` | `Qbox` | [Configuración y eventos](personaje-e-interfaz/spdrx-multi/eventos.md) |
+| **[spdrx_appearance](personaje-e-interfaz/spdrx-appearance/README.md)** | `1.3.5` | `Qbox` `QBCore` `ESX` | [Ítems y compat](personaje-e-interfaz/spdrx-appearance/items.md) · [Exports y eventos](personaje-e-interfaz/spdrx-appearance/exports.md) |
+| **[spdrx_hud](personaje-e-interfaz/spdrx-hud/README.md)** | `3.0.2` | `Qbox` `QBCore` `ESX` `Standalone` | [Exports y eventos](personaje-e-interfaz/spdrx-hud/exports.md) |
+| **[spdrx_chat](personaje-e-interfaz/spdrx-chat/README.md)** | `1.0.0` | `Qbox` `QBCore` `ESX` `OX` `Standalone` | [Exports y eventos](personaje-e-interfaz/spdrx-chat/exports.md) |
+| **[spdrx_radio](personaje-e-interfaz/spdrx-radio/README.md)** | `2.0.0` | `QBCore` (compat `Qbox`) | [Exports y eventos](personaje-e-interfaz/spdrx-radio/exports.md) |
+
+---
+
+## Free (Recursos Gratuitos)
+
+| Recurso | Versión | Tipo | Accesos directos |
+| :--- | :--- | :--- | :--- |
+| **[Codeutils](free/codeutils/README.md)** | `1.1.0` | `FREE` · Utilidades | [Exports y eventos](free/codeutils/exports.md) |
+| **[code_bridge](free/code-bridge/README.md)** | `1.2.9` | `FREE` · Bridge | [Exports y compat WSB](free/code-bridge/exports.md) |
+| **[sleepless_interact](free/sleepless-interact/README.md)** | `2.6.2` | `FREE` · Interact / Target | [GitHub oficial](https://github.com/Sleepless-Development/sleepless_interact) · [Descargar ZIP](https://github.com/Sleepless-Development/sleepless_interact/releases/latest/download/sleepless_interact.zip) · [Exports](free/sleepless-interact/exports.md) |
 
 {% hint style="info" %}
-Si vas a instalar varios recursos a la vez, empieza por [Orden en server.cfg y dependencias](inicio-rapido/orden-server-cfg.md).
+¿Necesitas ayuda? Revisa primero el [Checklist de seguridad y producción](inicio-rapido/seguridad-y-produccion.md) y [Soporte y FAQ](inicio-rapido/soporte.md).
 {% endhint %}

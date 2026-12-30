@@ -1,30 +1,16 @@
 ---
-description: Documentación oficial bilingüe de Spdrx Group para FiveM / Official bilingual documentation for Spdrx Group FiveM resources.
+description: "Documentación oficial bilingüe de Spdrx X Code Network para FiveM / Official bilingual documentation for Spdrx X Code Network FiveM resources."
 ---
 
-# Spdrx Group — Documentation
+# Spdrx X Code Network Docs
 
-Bienvenido a la documentación oficial de los recursos de **Spdrx Group** para FiveM.  
-Welcome to the official documentation for **Spdrx Group** FiveM resources.
+Selecciona tu idioma para explorar los **16 recursos** organizados por categorías (**Emergencias 911**, **Ilegal y Organizaciones**, **Economía y Banca**, **Vehículos y Audio**, **Administración y Seguridad**, **Personaje e Interfaz** y **Free**).
+
+* **[Español (`es/`)](es/README.md)** — Guías detalladas con apartados de instalación, ítems, exports y dependencias.
+* **[English (`en/`)](en/README.md)** — Detailed guides with dedicated installation, items, exports, and dependency pages.
+
+---
 
 {% hint style="info" %}
-Selecciona tu idioma para continuar / Select your language to continue.
-{% endhint %}
-
-## Idioma / Language
-
-* **[Español (`es/`)](es/README.md)** — Guías de instalación, configuración, comandos, permisos, exports, SQL, ítems y solución de problemas.
-* **[English (`en/`)](en/README.md)** — Installation guides, configuration reference, commands, permissions, exports, SQL, items, and troubleshooting.
-
----
-
-## Recursos incluidos / Included Resources (16)
-
-| Categoría / Category | Recursos / Resources |
-| :--- | :--- |
-| **Scripts principales / Core Scripts (12)** | `spdrx_adminmenu`, `spdrx_anuncios`, `spdrx_appearance`, `spdrx_banking`, `spdrx_chat`, `spdrx_chipeo`, `spdrx_hud`, `spdrx_medico`, `spdrx_multi`, `spdrx_org`, `spdrx_radio`, `spdrx_safezones` |
-| **Dependencias y assets / Dependencies & Assets (4)** | `code_bridge`, `Codeutils`, `sleepless_interact`, `spdrx_chipeo_assets` |
-
-{% hint style="warning" %}
-**Para el propietario del repositorio / For repository owners:** consulta [GITBOOK-SETUP.md](GITBOOK-SETUP.md) para conectar esta carpeta a GitBook con **Git Sync** (en un solo espacio o con selector de idioma `ES / EN` usando Variants).
+Consulta [GITBOOK-SETUP.md](GITBOOK-SETUP.md) para ver cómo están vinculadas ambas variantes en GitBook.
 {% endhint %}
