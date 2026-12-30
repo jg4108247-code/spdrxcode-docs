@@ -162,8 +162,5 @@ Explore every FiveM resource organized by **category**, with dedicated sub-pages
 </table>
 
 {% hint style="info" %}
-**Free Direct Downloads:**
-* **`Codeutils` (`v1.1.0`):** [Download ZIP](https://github.com/jg4108247-code/spdrxcode-docs/releases/latest/download/Codeutils.zip)
-* **`code_bridge` (`v1.2.9`):** [Download ZIP](https://github.com/jg4108247-code/spdrxcode-docs/releases/latest/download/code_bridge.zip)
-* **`sleepless_interact` (`v2.6.2`):** [GitHub](https://github.com/Sleepless-Development/sleepless_interact) · [Download ZIP](https://github.com/Sleepless-Development/sleepless_interact/releases/latest/download/sleepless_interact.zip) · [Official Docs](https://sleeplessdevelopment.dev/docs/interact)
+**Direct download for `sleepless_interact`:** [GitHub Repository](https://github.com/Sleepless-Development/sleepless_interact) · [Latest Release ZIP](https://github.com/Sleepless-Development/sleepless_interact/releases/latest/download/sleepless_interact.zip) · [Official Docs](https://sleeplessdevelopment.dev/docs/interact)
 {% endhint %}
