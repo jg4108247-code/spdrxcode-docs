@@ -1,5 +1,6 @@
 ---
 description: "Server export and RPC architecture for spdrx_adminmenu."
+icon: code
 ---
 
 # `spdrx_adminmenu` Exports & RPC

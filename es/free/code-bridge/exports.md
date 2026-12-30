@@ -1,5 +1,6 @@
 ---
 description: "Exports cliente/servidor y capa de compatibilidad wasabi_bridge (WSB) de code_bridge."
+icon: code
 ---
 
 # Exports y compatibilidad WSB de `code_bridge`

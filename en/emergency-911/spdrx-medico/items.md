@@ -1,5 +1,6 @@
 ---
 description: "Complete list of all 16 spdrx_medico items ready to copy into ox_inventory."
+icon: box-open
 ---
 
 # `spdrx_medico` Items

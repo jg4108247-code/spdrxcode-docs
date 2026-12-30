@@ -1,5 +1,6 @@
 ---
 description: "Configuration files, starter items, callbacks, and events for spdrx_multi."
+icon: code
 ---
 
 # `spdrx_multi` Config & Events

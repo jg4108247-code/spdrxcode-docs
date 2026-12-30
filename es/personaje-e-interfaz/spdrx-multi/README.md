@@ -1,41 +1,30 @@
 ---
-description: "Loading Screen y Multicharacter unificados para Qbox (qbx_core) con precarga rápida, escenas preset y slots por roles de Discord."
+description: "Loading Screen + Multicharacter unificados para Qbox (qbx_core) con precarga rápida, escenas preset y slots por roles de Discord."
+icon: users
 ---
 
 # `spdrx_multi`
 
-**Categoría:** Personaje, Interfaz y Comunicación · **Versión:** `5.2.0-qbox` · **Autor:** Spdrx (Qbox Edition)  
-**Framework:** `Qbox` (`qbx_core`) · **Reemplaza:** `qb-multicharacter`, `qbx_multicharacter` · **Locales (7):** `de`, `en`, `es`, `fr`, `pt`, `tr`, `zh`
+**Versión:** `5.2.0-qbox` · **Autor:** Spdrx (Qbox Edition) · **Frameworks:** Qbox
 
-{% hint style="success" %}
-**Apartados de este script:** [Configuración y eventos](eventos.md)
-{% endhint %}
+Loading Screen + Multicharacter unificados para Qbox (qbx_core) con precarga rápida, escenas preset y slots por roles de Discord.
 
-## Características principales
+## Apartados
 
-* **Loading screen + Handover unificado:** fondo (`youtube`/`video`/`image`), música (`Space` silenciar), precarga y botón `START`.
-* **Selector de personajes:** precarga durante loading, 5 escenas preset (`config/coords.lua`), postura (`side`/`front`), vehículo principal, antigüedad, efectivo/banco, trabajo y playtime.
-* **Slots por roles de Discord:** si `slots.discordRoles` tiene entradas, consulta la API v10 de Discord (`defaultSlot + mejorExtra`).
-* **Registro y borrado seguro:** validación de nombre, DOB, altura y backstory; borrado transaccional en las tablas de `config/tablelist.lua`.
-* **Routing buckets y anti-exploit:** bucket `src + 1000` hasta iniciar sesión y `DropPlayer` ante intentos no autorizados.
-
-## Instalación
-
-```cfg
-ensure ox_lib
-ensure oxmysql
-ensure qbx_core
-ensure spdrx_multi
-
-# Convars opcionales
-setr spdrx:NewPlayerApartmentInsideStart "false"
-set spdrx:DISCORD_GUILD_ID "YOUR_GUILD_ID"
-set spdrx:DISCORD_BOT_TOKEN "YOUR_BOT_TOKEN"
-```
-
-* Desactiva `qbx_multicharacter` / `qb-multicharacter`. No requiere SQL propio.
-* **Comandos:** `/relog` (y `/logout`), `/getbucketCheck` (`group.admin`), tecla `Space` en loading screen.
-
-{% hint style="warning" %}
-Mantén `loadscreen_manual_shutdown 'yes'` intacto en `fxmanifest.lua`.
-{% endhint %}
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Instalación</strong></td><td>Dependencias, orden en <code>server.cfg</code> y base de datos.</td><td><a href="installation.md">installation.md</a></td></tr>
+    <tr><td><strong>Guía de funciones</strong></td><td>Módulos, mecánicas y todo lo que incluye el script.</td><td><a href="features.md">features.md</a></td></tr>
+    <tr><td><strong>Configuración</strong></td><td>Opciones clave, tipos y valores por defecto.</td><td><a href="configuration.md">configuration.md</a></td></tr>
+    <tr><td><strong>Comandos y permisos</strong></td><td>Comandos, teclas, ACE, trabajos y rangos.</td><td><a href="commands.md">commands.md</a></td></tr>
+    <tr><td><strong>Exports y eventos</strong></td><td>API cliente/servidor, callbacks y eventos.</td><td><a href="exports.md">exports.md</a></td></tr>
+    <tr><td><strong>Solución de problemas</strong></td><td>Avisos reales, compatibilidad y fixes rápidos.</td><td><a href="troubleshooting.md">troubleshooting.md</a></td></tr>
+  </tbody>
+</table>

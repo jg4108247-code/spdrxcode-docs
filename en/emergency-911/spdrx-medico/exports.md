@@ -1,5 +1,6 @@
 ---
 description: "Client/server exports, callbacks, and main events for spdrx_medico."
+icon: code
 ---
 
 # `spdrx_medico` Exports & Events

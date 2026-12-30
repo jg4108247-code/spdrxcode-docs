@@ -1,5 +1,6 @@
 ---
 description: "All 7 spdrx_org items ready for ox_inventory, QBCore/Qbox, and ESX SQL."
+icon: box-open
 ---
 
 # `spdrx_org` Items

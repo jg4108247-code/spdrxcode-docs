@@ -1,5 +1,6 @@
 ---
 description: Recommended server.cfg load order, required dependencies, and baseline ACE permissions.
+icon: server
 ---
 
 # `server.cfg` Load Order & Dependencies

@@ -1,5 +1,6 @@
 ---
 description: Critical pre-production review covering webhooks, permissions, debug flags, and code-verified audit notes.
+icon: shield-halved
 ---
 
 # Security & Production Checklist

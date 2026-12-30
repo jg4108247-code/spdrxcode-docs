@@ -1,5 +1,6 @@
 ---
 description: "Exports de cliente y servidor de spdrx_appearance."
+icon: code
 ---
 
 # Exports y eventos de `spdrx_appearance`

@@ -1,5 +1,6 @@
 ---
 description: "Exports de cliente y eventos activos de spdrx_radio."
+icon: code
 ---
 
 # Exports y eventos de `spdrx_radio`

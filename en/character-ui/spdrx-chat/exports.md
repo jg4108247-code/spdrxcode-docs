@@ -1,5 +1,6 @@
 ---
 description: "Client/server exports and events for spdrx_chat."
+icon: code
 ---
 
 # `spdrx_chat` Exports & Events

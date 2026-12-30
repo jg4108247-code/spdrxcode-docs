@@ -1,5 +1,6 @@
 ---
 description: "Archivos de configuración, ítems iniciales, callbacks y eventos de spdrx_multi."
+icon: code
 ---
 
 # Configuración y eventos de `spdrx_multi`

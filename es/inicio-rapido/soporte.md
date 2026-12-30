@@ -1,5 +1,6 @@
 ---
 description: Preguntas frecuentes generales, convenciones de documentación y recomendaciones para soporte técnico.
+icon: circle-question
 ---
 
 # Soporte y FAQ

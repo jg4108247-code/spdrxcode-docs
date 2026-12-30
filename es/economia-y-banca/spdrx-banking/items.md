@@ -1,5 +1,6 @@
 ---
 description: "Los 3 ítems oficiales de spdrx_banking (debitcard, spdrx_cheque y spdrx_receipt) listos para ox_inventory."
+icon: box-open
 ---
 
 # Ítems de `spdrx_banking`

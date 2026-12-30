@@ -1,5 +1,6 @@
 ---
 description: "Paquete de assets obligatorio spdrx_chipeo_assets: 25 modelos 3D (.ydr/.ytd) y 9 animaciones hidráulicas (.ycd) para spdrx_chipeo."
+icon: puzzle-piece
 ---
 
 # Dependencias — `spdrx_chipeo_assets`

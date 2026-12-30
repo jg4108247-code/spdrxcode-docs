@@ -14,6 +14,7 @@ layout:
     visible: false
   pagination:
     visible: true
+icon: house
 ---
 
 # Spdrx X Code Network

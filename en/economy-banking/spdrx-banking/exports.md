@@ -1,5 +1,6 @@
 ---
 description: "Client/server exports, callbacks, and lb-phone bridge for spdrx_banking."
+icon: code
 ---
 
 # `spdrx_banking` Exports & Callbacks

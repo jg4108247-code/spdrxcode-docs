@@ -1,51 +1,30 @@
 ---
-description: "Safe & general zones for Qbox with MySQL, FreeCam polygon creator, rules/exceptions, 26 sounds, and custom banners."
+description: "Safe & general zones for Qbox with MySQL persistence, FreeCam polygon creator, rules/exceptions, 26 sounds, and custom banners."
+icon: shield
 ---
 
 # `spdrx_safezones`
 
-**Category:** Administration & Security · **Version:** `1.0.0` · **Author:** Spdrx Group  
-**Framework:** `Qbox` (`qbx_core`) · **UI Language:** Spanish
+**Version:** `1.0.0` · **Author:** Spdrx Group · **Frameworks:** Qbox
 
-{% hint style="success" %}
-**Sections for this script:** [Exports & Events](exports.md)
-{% endhint %}
+Safe & general zones for Qbox with MySQL persistence, FreeCam polygon creator, rules/exceptions, 26 sounds, and custom banners.
 
-{% hint style="warning" %}
-The included `README.md` is outdated (mentions JSON-only and `/safezone`). The **actual code** uses **MySQL (`oxmysql`)** (with one-time migration from `data/zones.json`) and command **`/crearsafezone`**.
-{% endhint %}
+## Sections
 
-## Core Features
-
-* **Admin panel (`/crearsafezone`):** map view, CRUD, smart teleport, GPS waypoint, active toggle, debug wireframe, and audit metadata.
-* **Types & shapes:** `safe` (rules) or `general` (banner/sound only); `circle` (`1–2000m`) or `poly` (`3–100` pts) with `minZ`/`maxZ`.
-* **Rules & exceptions:** `invincible`, `noWeapons` (`LocalPlayer.state.canUseWeapons = false`), `noDriveBy`, `noCollision`, `speedLimit` (`0–400 km/h`), `blockedControls`, and up to 20 exceptions by `job` or ACE `group`.
-* **FreeCam polygon creator:** `WASD`, `Q`/`E`, `Shift`/`Alt`, LMB add, RMB undo, Wheel `maxZ`, Arrows `minZ`, `Enter` confirm, `Backspace` cancel.
-* **Banners & audio:** 8 text segments, 8 positions, 9 fonts, 16 layouts, 36 finishes, and **26 `.wav` sounds**.
-
-## Installation
-
-```cfg
-ensure oxmysql
-ensure ox_lib
-ensure qbx_core
-ensure spdrx_safezones
-
-add_ace resource.ox_lib command.add_ace allow
-add_ace resource.ox_lib command.remove_ace allow
-add_ace group.admin spdrx_safezones.admin allow
-```
-
-* **Database:** `spdrx_safezones` and `spdrx_safezones_logs` auto-create on startup.
-* **Manifest note:** add `'ui/img/*.webp'` to `files` in `fxmanifest.lua` if the panel map image doesn't load in-game.
-* **Blips:** currently forced to `enabled = false` in code.
-
-## Configuration (`config.lua`)
-
-| Option | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Config.Command` | `string` | `'crearsafezone'` | Admin command |
-| `Config.AdminGroup` | `string` | `'group.admin'` | Admin ACE group |
-| `Config.CheckInterval` | `int` | `300` | Zone check interval (ms) |
-| `Config.DebugDistance` | `float` | `400.0` | Wireframe debug distance |
-| `Config.CameraSpeed` | `float` | `20.0` | FreeCam speed (m/s) |
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Installation</strong></td><td>Dependencies, <code>server.cfg</code> order, and database setup.</td><td><a href="installation.md">installation.md</a></td></tr>
+    <tr><td><strong>Features guide</strong></td><td>Modules, mechanics, and everything included.</td><td><a href="features.md">features.md</a></td></tr>
+    <tr><td><strong>Configuration</strong></td><td>Key config options, types, and defaults.</td><td><a href="configuration.md">configuration.md</a></td></tr>
+    <tr><td><strong>Commands & permissions</strong></td><td>Commands, keybinds, ACE, jobs, and ranks.</td><td><a href="commands.md">commands.md</a></td></tr>
+    <tr><td><strong>Exports & events</strong></td><td>Client/server API, callbacks, and events.</td><td><a href="exports.md">exports.md</a></td></tr>
+    <tr><td><strong>Troubleshooting</strong></td><td>Verified gotchas, compatibility notes, and quick fixes.</td><td><a href="troubleshooting.md">troubleshooting.md</a></td></tr>
+  </tbody>
+</table>

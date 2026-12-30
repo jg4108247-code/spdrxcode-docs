@@ -1,41 +1,30 @@
 ---
 description: "Tactical pma-voice radio with NUI panel, GPS head dot, native teammate outline, frequency map blips, pings, and animations."
+icon: tower-broadcast
 ---
 
 # `spdrx_radio`
 
-**Category:** Character, UI & Comms · **Version:** `2.0.0` · **Author:** Code Network  
-**Dependencies:** `qb-core` (`Qbox` compat), `ox_lib`, `pma-voice` · **UI Language:** Spanish
+**Version:** `2.0.0` · **Author:** Code Network · **Frameworks:** QBCore (compat Qbox)
 
-{% hint style="success" %}
-**Sections for this script:** [Exports & Events](exports.md)
-{% endhint %}
+Tactical pma-voice radio with NUI panel, GPS head dot, native teammate outline, frequency map blips, pings, and animations.
 
-{% hint style="warning" %}
-`server/canales.lua` is not loaded in `fxmanifest.lua`, so **job-based channel restrictions are inactive**, and `/test*` commands have no ACE check.
-{% endhint %}
+## Sections
 
-## Core Features
-
-* **Channels & volume (`pma-voice`):** editable callsign (max 20 chars, KVP), talking indicator, and volume slider (`0–100`).
-* **GPS head dot & native outline:** head marker (`50m`) and `SetEntityDrawOutline` (`250m`, `#FCB616`). Automatically disabled during `inDuel`.
-* **Frequency map blips:** syncs every `1500ms`; flashes & scales `1.3x` when talking.
-* **Tactical ping (`MOUSE_MIDDLE` / `/ping`):** raycast `250m` (`3500m` aiming), 3D marker & blip for `60s`.
-* **Animations & prop (`prop_cs_hand_radio`):** 3 presets (`radio1`, `radio2`, `radio3`).
-
-## Installation & Commands
-
-```cfg
-ensure qb-core
-ensure ox_lib
-ensure pma-voice
-ensure spdrx_radio
-```
-
-| Command / Key | Description |
-| :--- | :--- |
-| `/radio` | Open NUI panel |
-| `/gps`, `/puntico`, `/bolita` | Toggle head-dot & outline |
-| `/radioping`, `/marcar`, `/ping` (`MOUSE_MIDDLE`) | Tactical ping |
-| `/removemarcador`, `/borrarmarcador`, `/quitarping` | Clear pings |
-| `/testbot`, `/testoutline`, `/testnativeoutline`, `/outlinemode`, `/radiodebug` | Debug *(restrict in prod)* |
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Installation</strong></td><td>Dependencies, <code>server.cfg</code> order, and database setup.</td><td><a href="installation.md">installation.md</a></td></tr>
+    <tr><td><strong>Features guide</strong></td><td>Modules, mechanics, and everything included.</td><td><a href="features.md">features.md</a></td></tr>
+    <tr><td><strong>Configuration</strong></td><td>Key config options, types, and defaults.</td><td><a href="configuration.md">configuration.md</a></td></tr>
+    <tr><td><strong>Commands & permissions</strong></td><td>Commands, keybinds, ACE, jobs, and ranks.</td><td><a href="commands.md">commands.md</a></td></tr>
+    <tr><td><strong>Exports & events</strong></td><td>Client/server API, callbacks, and events.</td><td><a href="exports.md">exports.md</a></td></tr>
+    <tr><td><strong>Troubleshooting</strong></td><td>Verified gotchas, compatibility notes, and quick fixes.</td><td><a href="troubleshooting.md">troubleshooting.md</a></td></tr>
+  </tbody>
+</table>

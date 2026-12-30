@@ -1,5 +1,6 @@
 ---
 description: "Client exports, server exports, and server-only API events for spdrx_org."
+icon: code
 ---
 
 # `spdrx_org` Exports & Events

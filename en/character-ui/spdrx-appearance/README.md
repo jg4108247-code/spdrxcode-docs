@@ -1,34 +1,31 @@
 ---
-description: "Appearance editor, tattoos, shareable outfits, skin migration, and integrated Clothing Remove module."
+description: "Appearance editor, tattoos, shareable outfits, skin migration, and integrated Clothing Remove UI."
+icon: shirt
 ---
 
 # `spdrx_appearance`
 
-**Category:** Character, UI & Comms · **Version:** `1.3.5` · **Author:** Code Network  
-**Frameworks:** `Qbox` `QBCore` `ESX` (via `code_bridge`) · **Locales (9):** `bg`, `da`, `de`, `en`, `es`, `fr`, `nl`, `np`, `ptbr`
+**Version:** `1.3.5` · **Author:** Code Network · **Frameworks:** Qbox · QBCore · ESX
 
-{% hint style="success" %}
-**Sections for this script:** [Items & Compatibility](items.md) · [Exports & Events](exports.md)
-{% endhint %}
+Appearance editor, tattoos, shareable outfits, skin migration, and integrated Clothing Remove UI.
 
-## Core Features
+## Sections
 
-* **6 menu types:** `appearance` (8 tabs), `clothing`, `barber`, `surgeon`, `tattoos`, and `outfits`.
-* **Outfits system:** save, rename, delete, import by DB ID, job uniforms, and usable packed item (`clothes`).
-* **16 clothing stores, 8 barbershops, and 7 tattoo studios** with `bl_sprites` or `textUI` fallback.
-* **Migration (`/migrate`):** from `illenium`, `qb`, `esx`, or `fivem-appearance`.
-* **Integrated `Clothing Remove` UI:** toggle 9 components & 4 props with animations, presets, and draggable position.
-
-## Installation
-
-```cfg
-ensure oxmysql
-ensure ox_lib
-ensure code_bridge
-ensure bl_sprites
-ensure spdrx_appearance
-```
-
-* **Database:** import `appearance.sql` (also auto-verified on startup): `appearance` and `outfits`.
-* **Commands:** `/skin [target] [type]` (`group.admin`), `/reloadskin`, `/migrate`, `/removeropa`, `/chaqueta`, `/pantalon`, `/zapatos`, `/chaleco`, `/mask`, `/lentes`, `/guantes`, `/reloj`, `/arete`, `/cadena`, `/mochila`, `/gorra`, `/ropapos`, `/resetropapos`.
-* **Keybind:** `E` (`Config.openControl`).
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Installation</strong></td><td>Dependencies, <code>server.cfg</code> order, and database setup.</td><td><a href="installation.md">installation.md</a></td></tr>
+    <tr><td><strong>Features guide</strong></td><td>Modules, mechanics, and everything included.</td><td><a href="features.md">features.md</a></td></tr>
+    <tr><td><strong>Configuration</strong></td><td>Key config options, types, and defaults.</td><td><a href="configuration.md">configuration.md</a></td></tr>
+    <tr><td><strong>Commands & permissions</strong></td><td>Commands, keybinds, ACE, jobs, and ranks.</td><td><a href="commands.md">commands.md</a></td></tr>
+    <tr><td><strong>Items & compatibility</strong></td><td>Copy-paste inventory definitions and icon guide.</td><td><a href="items.md">items.md</a></td></tr>
+    <tr><td><strong>Exports & events</strong></td><td>Client/server API, callbacks, and events.</td><td><a href="exports.md">exports.md</a></td></tr>
+    <tr><td><strong>Troubleshooting</strong></td><td>Verified gotchas, compatibility notes, and quick fixes.</td><td><a href="troubleshooting.md">troubleshooting.md</a></td></tr>
+  </tbody>
+</table>

@@ -1,5 +1,6 @@
 ---
 description: "Client/server exports and wasabi_bridge (WSB) compatibility layer for code_bridge."
+icon: code
 ---
 
 # `code_bridge` Exports & WSB Compatibility

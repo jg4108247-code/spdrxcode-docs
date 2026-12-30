@@ -1,45 +1,30 @@
 ---
-description: "Panel táctico de anuncios con 22 plantillas personalizables, 15 sonidos, permisos por trabajo y MySQL."
+description: "Estudio táctico de anuncios con 22 plantillas personalizables, 15 sonidos, permisos por trabajo, almacenamiento MySQL y export servidor."
+icon: bullhorn
 ---
 
 # `spdrx_anuncios`
 
-**Categoría:** Administración y Seguridad · **Versión:** `2.1.0` · **Autor:** Spdrx Group  
-**Frameworks:** `Qbox` `QBCore` `ESX` `Standalone` · **Locales:** `es`, `en`
+**Versión:** `2.1.0` · **Autor:** Spdrx Group · **Frameworks:** Qbox · QBCore · ESX · Standalone
 
-{% hint style="success" %}
-**Apartados de este script:** [Exports y eventos](exports.md)
-{% endhint %}
+Estudio táctico de anuncios con 22 plantillas personalizables, 15 sonidos, permisos por trabajo, almacenamiento MySQL y export servidor.
 
-## Características principales
+## Apartados
 
-* **Estudio visual (`/crearanuncios`):** crea, edita, borra y previsualiza plantillas en vivo.
-* **22 estilos visuales**, **8 posiciones**, **10 animaciones de entrada**, **4 animaciones de logo**, **8 fuentes**, **7 efectos de título**, **8 efectos de fondo** y **15 sonidos** (más archivos propios en `ui/sounds/`).
-* **Publicador por trabajo (`/anuncio`):** filtra por `trabajo` y grado mínimo con temporizador de cooldown.
-* **Toggle jugador (`/veranuncios`):** oculta/muestra anuncios localmente (KVP).
-* **Seguridad de imágenes:** solo permite HTTPS de `Config.HostsImagen` (`r2.fivemanage.com`, `fivemanage.com`).
-
-## Instalación
-
-```cfg
-ensure oxmysql
-ensure ox_lib
-ensure spdrx_anuncios
-
-add_ace group.admin anuncios.admin allow
-```
-
-* **Base de datos:** importa `sql/spdrx_anuncios.sql` (también se auto-crea con migración KVP→SQL).
-
-{% hint style="danger" %}
-Reemplaza la URL de webhook en `config/sv_config.lua` por la tuya antes de abrir tu servidor.
-{% endhint %}
-
-## Comandos
-
-| Comando | Acceso | Descripción |
-| :--- | :--- | :--- |
-| `/crearanuncios` | Admin | Abre el gestor visual de plantillas |
-| `/anuncio` | Trabajos autorizados / Admin | Abre el publicador |
-| `/veranuncios` | Todos | Oculta/muestra anuncios localmente |
-| `anuncios_reset` | Consola (`src == 0`) | Reinicia `spdrx_anuncios` desde `Config.Anuncios` |
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Instalación</strong></td><td>Dependencias, orden en <code>server.cfg</code> y base de datos.</td><td><a href="installation.md">installation.md</a></td></tr>
+    <tr><td><strong>Guía de funciones</strong></td><td>Módulos, mecánicas y todo lo que incluye el script.</td><td><a href="features.md">features.md</a></td></tr>
+    <tr><td><strong>Configuración</strong></td><td>Opciones clave, tipos y valores por defecto.</td><td><a href="configuration.md">configuration.md</a></td></tr>
+    <tr><td><strong>Comandos y permisos</strong></td><td>Comandos, teclas, ACE, trabajos y rangos.</td><td><a href="commands.md">commands.md</a></td></tr>
+    <tr><td><strong>Exports y eventos</strong></td><td>API cliente/servidor, callbacks y eventos.</td><td><a href="exports.md">exports.md</a></td></tr>
+    <tr><td><strong>Solución de problemas</strong></td><td>Avisos reales, compatibilidad y fixes rápidos.</td><td><a href="troubleshooting.md">troubleshooting.md</a></td></tr>
+  </tbody>
+</table>

@@ -1,5 +1,6 @@
 ---
 description: "Active client exports and events for spdrx_radio."
+icon: code
 ---
 
 # `spdrx_radio` Exports & Events

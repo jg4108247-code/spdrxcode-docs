@@ -1,5 +1,6 @@
 ---
 description: "Lista completa de los 16 ítems de spdrx_medico listos para copiar en ox_inventory."
+icon: box-open
 ---
 
 # Ítems de `spdrx_medico`

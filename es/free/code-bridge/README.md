@@ -1,43 +1,30 @@
 ---
-description: "Puente gratuito multi-framework con NUI integrada, drag-give para ox_inventory y compatibilidad wasabi_bridge."
+description: "Puente gratuito multi-framework con NUI integrada, drag-give para ox_inventory y compatibilidad wasabi_bridge (WSB)."
+icon: link
 ---
 
 # `code_bridge`
 
-**Categoría:** Free (Recursos Gratuitos) · **Versión:** `1.2.9` · **Autor:** Code Network  
-**Usado por:** `spdrx_appearance`, `spdrx_medico` (y cualquier script con `@code_bridge/import.lua`)
+**Versión:** `1.2.9` · **Autor:** Code Network · **Frameworks:** Qbox · QBCore · ESX · Standalone
 
-{% hint style="success" %}
-**Apartados de este recurso:** [Exports y compatibilidad WSB](exports.md)
-{% endhint %}
+Puente gratuito multi-framework con NUI integrada, drag-give para ox_inventory y compatibilidad wasabi_bridge (WSB).
 
-## Sistemas soportados (auto-detect)
+## Apartados
 
-* **Frameworks:** `esx`, `qbcore`, `qbox`, `standalone`
-* **Inventarios:** `ox_inventory`, `qb-inventory`, `ps-inventory`, `lj-inventory`, `qs-inventory`, `core_inventory`, `codem-inventory`, `esx`, `qb`, `jaksam_inventory` (server)
-* **Targets:** `ox_target`, `sleepless_interact`, `qb-target`, `qtarget`
-* **Notificaciones:** `code` (NUI propia), `ox_lib`, `okok`, `esx`, `qb`, `native`
-* **Ropa:** `CodeAppearance`, `illenium-appearance`, `fivem-appearance`, `bl_appearance`, `qb-clothing`, `esx_skin`, `skinchanger`, `codem-appearance`, `ox_appearance`, `wasabi_clothing`, `rcore_clothing`
-* **Garajes:** `qs-advancedgarages`, `jg-advancedgarages`, `cd_garage`, `okokGarage`, `qb-garages`, `loaf_garage`, `ak47_qb_garage`, `renzu_garage`, `ND_Garage`, `mGarage`
-* **Ambulancia / Dispatch:** `spdrx_medico`, `cuxial_medical`, `p_ambulancejob`, `ak47_ambulancejob`, `qbx_medical`, `wasabi_ambulance(_v2)`, `brutal_ambulance`, `esx_ambulancejob`, `qb-ambulancejob`, `ars_ambulancejob`, `cd_dispatch`, `ps-dispatch`
-
-## Instalación
-
-```cfg
-ensure ox_lib
-ensure qbx_core          # o qb-core / es_extended
-ensure ox_inventory
-ensure sleepless_interact
-ensure code_bridge       # SIEMPRE antes de spdrx_appearance y spdrx_medico
-```
-
-* Incluye `@code_bridge/import.lua` (expone `wsb`, `WSB` y `SpdrxBridge` compat v`169`) y `imports/ox_inventory/{shared,client,server}.lua` para arrastrar ítems a jugadores cercanos.
-
-## Configuración (`config.lua` → `BridgeConfig`)
-
-| Opción | Tipo | Por defecto | Descripción |
-| :--- | :--- | :--- | :--- |
-| `Framework` / `Inventory` / `Target` / `Clothing` / `Garage` / `Ambulance` | `string` | `'auto'` | Manual o detección automática |
-| `Notify` | `string` | `'code'` | `'code'`, `'ox_lib'`, `'okok'`, `'esx'`, `'qb'`, `'native'` |
-| `TextUIPosition` | `string` | `'right-center'` | Posición del TextUI |
-| `DragGive.Enabled` / `MaxDistance` | `bool` / `float` | `true` / `4.0` | Drag-give a jugadores (servidor valida `<= 15.0`) |
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Instalación</strong></td><td>Dependencias, orden en <code>server.cfg</code> y base de datos.</td><td><a href="installation.md">installation.md</a></td></tr>
+    <tr><td><strong>Guía de funciones</strong></td><td>Módulos, mecánicas y todo lo que incluye el script.</td><td><a href="features.md">features.md</a></td></tr>
+    <tr><td><strong>Configuración</strong></td><td>Opciones clave, tipos y valores por defecto.</td><td><a href="configuration.md">configuration.md</a></td></tr>
+    <tr><td><strong>Comandos y permisos</strong></td><td>Comandos, teclas, ACE, trabajos y rangos.</td><td><a href="commands.md">commands.md</a></td></tr>
+    <tr><td><strong>Exports y eventos</strong></td><td>API cliente/servidor, callbacks y eventos.</td><td><a href="exports.md">exports.md</a></td></tr>
+    <tr><td><strong>Solución de problemas</strong></td><td>Avisos reales, compatibilidad y fixes rápidos.</td><td><a href="troubleshooting.md">troubleshooting.md</a></td></tr>
+  </tbody>
+</table>

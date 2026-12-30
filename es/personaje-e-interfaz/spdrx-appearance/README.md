@@ -1,34 +1,31 @@
 ---
 description: "Editor de apariencia, tatuajes, outfits compartibles, migración de skins y módulo integrado Clothing Remove."
+icon: shirt
 ---
 
 # `spdrx_appearance`
 
-**Categoría:** Personaje, Interfaz y Comunicación · **Versión:** `1.3.5` · **Autor:** Code Network  
-**Frameworks:** `Qbox` `QBCore` `ESX` (vía `code_bridge`) · **Locales (9):** `bg`, `da`, `de`, `en`, `es`, `fr`, `nl`, `np`, `ptbr`
+**Versión:** `1.3.5` · **Autor:** Code Network · **Frameworks:** Qbox · QBCore · ESX
 
-{% hint style="success" %}
-**Apartados de este script:** [Ítems y compatibilidad](items.md) · [Exports y eventos](exports.md)
-{% endhint %}
+Editor de apariencia, tatuajes, outfits compartibles, migración de skins y módulo integrado Clothing Remove.
 
-## Características principales
+## Apartados
 
-* **6 tipos de menú:** `appearance` (8 pestañas), `clothing`, `barber`, `surgeon`, `tattoos` y `outfits`.
-* **Outfits avanzados:** guardar, renombrar, borrar, importar por ID, uniformes por trabajo/rango e ítem usable (`clothes`).
-* **16 tiendas de ropa, 8 barberías y 7 estudios de tatuajes** con marcadores `bl_sprites` o fallback `textUI`.
-* **Migración (`/migrate`):** desde `illenium`, `qb`, `esx` o `fivem-appearance`.
-* **Módulo integrado `Clothing Remove`:** quita/pone 9 prendas y 4 accesorios con animaciones, presets y posición arrastrable.
-
-## Instalación
-
-```cfg
-ensure oxmysql
-ensure ox_lib
-ensure code_bridge
-ensure bl_sprites
-ensure spdrx_appearance
-```
-
-* **Base de datos:** importa `appearance.sql` (también se verifica automáticamente al iniciar): tablas `appearance` y `outfits`.
-* **Comandos:** `/skin [target] [type]` (`group.admin`), `/reloadskin`, `/migrate`, `/removeropa`, `/chaqueta`, `/pantalon`, `/zapatos`, `/chaleco`, `/mask`, `/lentes`, `/guantes`, `/reloj`, `/arete`, `/cadena`, `/mochila`, `/gorra`, `/ropapos`, `/resetropapos`.
-* **Keybind:** `E` (`Config.openControl`).
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Instalación</strong></td><td>Dependencias, orden en <code>server.cfg</code> y base de datos.</td><td><a href="installation.md">installation.md</a></td></tr>
+    <tr><td><strong>Guía de funciones</strong></td><td>Módulos, mecánicas y todo lo que incluye el script.</td><td><a href="features.md">features.md</a></td></tr>
+    <tr><td><strong>Configuración</strong></td><td>Opciones clave, tipos y valores por defecto.</td><td><a href="configuration.md">configuration.md</a></td></tr>
+    <tr><td><strong>Comandos y permisos</strong></td><td>Comandos, teclas, ACE, trabajos y rangos.</td><td><a href="commands.md">commands.md</a></td></tr>
+    <tr><td><strong>Ítems y compatibilidad</strong></td><td>Definiciones listas para copiar a tu inventario.</td><td><a href="items.md">items.md</a></td></tr>
+    <tr><td><strong>Exports y eventos</strong></td><td>API cliente/servidor, callbacks y eventos.</td><td><a href="exports.md">exports.md</a></td></tr>
+    <tr><td><strong>Solución de problemas</strong></td><td>Avisos reales, compatibilidad y fixes rápidos.</td><td><a href="troubleshooting.md">troubleshooting.md</a></td></tr>
+  </tbody>
+</table>

@@ -1,5 +1,6 @@
 ---
 description: Orden recomendado de carga en server.cfg, dependencias obligatorias y permisos ACE base.
+icon: server
 ---
 
 # Orden en `server.cfg` y dependencias

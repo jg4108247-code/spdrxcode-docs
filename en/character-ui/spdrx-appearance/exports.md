@@ -1,5 +1,6 @@
 ---
 description: "Client and server exports and key events for spdrx_appearance."
+icon: code
 ---
 
 # `spdrx_appearance` Exports & Events

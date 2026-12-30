@@ -1,58 +1,31 @@
 ---
 description: "Banca táctica Obsidian con ATMs animados, préstamos, cheques, recibos, cuentas conjuntas, inversiones, app LB-Phone y panel /bankadmin."
+icon: landmark
 ---
 
 # `spdrx_banking`
 
-**Categoría:** Economía y Banca · **Versión:** `2.1.0` · **Autor:** Spdrx Group  
-**Frameworks:** `Qbox` `QBCore` `ESX` · **Inventario:** `ox_inventory` · **Locales:** `es`, `en`
+**Versión:** `2.1.0` · **Autor:** Spdrx Group · **Frameworks:** Qbox · QBCore · ESX
 
-{% hint style="success" %}
-**Apartados de este script:** [Ítems (3)](items.md) · [Exports y callbacks](exports.md)
-{% endhint %}
+Banca táctica Obsidian con ATMs animados, préstamos, cheques, recibos, cuentas conjuntas, inversiones, app LB-Phone y panel /bankadmin.
 
-## Características principales
+## Apartados
 
-* **Banca principal:** cuenta corriente, ahorros, depósitos, retiros, transferencias por número de cuenta/jugador e historial completo.
-* **Tarjeta de débito y PIN** (`Config.debitCard.enabled = false` por defecto): emisión (`debitcard`), PIN, límite de intentos, congelación y límite diario en ATM.
-* **ATMs animados:** detecta props (`prop_atm_01/02/03`, `prop_fleeca_atm`) y coordenadas manuales; soporta `ox_target`, [`sleepless_interact`](../../free/sleepless-interact/README.md), ambos o prompt `[E]`.
-* **Préstamos y Credit Score:** puntuación (`low`/`good`/`high`), 8 planes (`$200–$50,000`, `10%–25%` interés), pagos parciales y cooldown progresivo.
-* **Cheques (`spdrx_cheque`) y recibos (`spdrx_receipt`):** ítems físicos con vista de documento en UI.
-* **Módulos avanzados:** contactos, cuentas conjuntas, facturas, cuentas de sociedad (por trabajo), inversiones CD (`12h/3%`, `24h/6%`, `72h/12%`) y pagos programados automáticos.
-* **App `Fleeca Banking` para `lb-phone`:** Face ID, saldos, transferencias, ahorros y canje de cheques.
-* **Economy Admin Dashboard (`/bankadmin`):** métricas globales, edición online/offline, crédito, tarjetas, cheques, préstamos, sociedades y **creación en vivo de bancos/ATMs** (`spdrx_banking_points`).
-
-## Requisitos e instalación
-
-{% code title="server.cfg" %}
-```cfg
-ensure ox_lib
-ensure oxmysql
-ensure ox_inventory
-ensure spdrx_banking
-
-add_ace group.admin spdrx_banking.admin allow
-```
-{% endcode %}
-
-1. **Base de datos:** importa `sql/spdrx_banking.sql` (**13 tablas**): `spdrx_banking_accounts`, `spdrx_banking_loans`, `spdrx_banking_transactions`, `spdrx_banking_cheques`, `spdrx_banking_contacts`, `spdrx_banking_joint_accounts`, `spdrx_banking_joint_members`, `spdrx_banking_invoices`, `spdrx_banking_societies`, `spdrx_banking_society_logs`, `spdrx_banking_investments`, `spdrx_banking_scheduled`, `spdrx_banking_points`.
-2. **Ítems e iconos:** consulta el apartado **[Ítems](items.md)**.
-
-## Configuración (`shared/config.lua` y `core/server/sv_config.lua`)
-
-| Opción | Tipo | Por defecto | Descripción |
-| :--- | :--- | :--- | :--- |
-| `Config.Locale` | `string` | `'es'` | `'es'` o `'en'` |
-| `Config.Framework` | `string` | `'auto'` | `'auto'`, `'esx'`, `'qb'`, `'qbox'` |
-| `Config.maxTransaction` | `int` | `1000000` | Límite por operación |
-| `Config.debitCard.enabled` | `bool` | `false` | Requiere tarjeta física y PIN |
-| `Config.savingsAccount.enabled` | `bool` | `true` | Habilita cuenta de ahorros |
-| `Config.loans.enabled` | `bool` | `true` | Préstamos con Credit Score (`startingCredit=130`) |
-| `Config.phoneApp.enabled` | `bool` | `true` | App `fleeca-banking` en `lb-phone` |
-| `Config.cheques.enabled` / `receipts.enabled` | `bool` | `true` / `true` | Cheques (`$10–$500,000`) y recibos imprimibles |
-| `Config.atmProps.interact` | `string` | `'auto'` | `'auto'`, `'both'`, `'ox_target'`, `'sleepless_interact'`, `'prompt'` |
-| `SVConfig.Webhooks.enabled` | `bool` | `false` | Logs en Discord (solo servidor) |
-
-## Comando y permisos
-
-* **`/bankadmin`** — requiere ACE (`spdrx_banking.admin`, `command.bankadmin`, `command`), permiso QB/Qbox (`admin`/`god`) o grupo ESX (`admin`/`superadmin`).
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Instalación</strong></td><td>Dependencias, orden en <code>server.cfg</code> y base de datos.</td><td><a href="installation.md">installation.md</a></td></tr>
+    <tr><td><strong>Guía de funciones</strong></td><td>Módulos, mecánicas y todo lo que incluye el script.</td><td><a href="features.md">features.md</a></td></tr>
+    <tr><td><strong>Configuración</strong></td><td>Opciones clave, tipos y valores por defecto.</td><td><a href="configuration.md">configuration.md</a></td></tr>
+    <tr><td><strong>Comandos y permisos</strong></td><td>Comandos, teclas, ACE, trabajos y rangos.</td><td><a href="commands.md">commands.md</a></td></tr>
+    <tr><td><strong>Ítems (3)</strong></td><td>Definiciones listas para copiar a tu inventario.</td><td><a href="items.md">items.md</a></td></tr>
+    <tr><td><strong>Exports y eventos</strong></td><td>API cliente/servidor, callbacks y eventos.</td><td><a href="exports.md">exports.md</a></td></tr>
+    <tr><td><strong>Solución de problemas</strong></td><td>Avisos reales, compatibilidad y fixes rápidos.</td><td><a href="troubleshooting.md">troubleshooting.md</a></td></tr>
+  </tbody>
+</table>

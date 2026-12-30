@@ -1,49 +1,34 @@
 ---
-description: "Librería gratuita de interacción DUI 3D con enlace directo a GitHub, descarga oficial y compatibilidad drop-in para ox_target, qb-target, qtarget e interact."
+description: "Librería gratuita DUI 3D con enlace directo a GitHub, descarga ZIP oficial y compatibilidad drop-in para ox_target, qb-target, qtarget e interact."
+icon: hand-pointer
 ---
 
 # `sleepless_interact`
 
-**Categoría:** Free (Recursos Gratuitos) · **Versión:** `2.6.2` · **Autor:** Sleepless Development  
-**Dependencia:** `ox_lib` · **Reemplaza:** `ox_target`, `qtarget` (`provides`)
+**Versión:** `2.6.2` · **Autor:** Sleepless Development · **Frameworks:** Qbox · QBCore · ESX · OX · ND
+
+Librería gratuita DUI 3D con enlace directo a GitHub, descarga ZIP oficial y compatibilidad drop-in para ox_target, qb-target, qtarget e interact.
 
 {% hint style="success" %}
-**Enlaces oficiales directos:**
-* **Repositorio en GitHub:** [https://github.com/Sleepless-Development/sleepless_interact](https://github.com/Sleepless-Development/sleepless_interact)
-* **Descarga directa (última release ZIP):** [https://github.com/Sleepless-Development/sleepless_interact/releases/latest/download/sleepless_interact.zip](https://github.com/Sleepless-Development/sleepless_interact/releases/latest/download/sleepless_interact.zip)
-* **Documentación oficial:** [https://sleeplessdevelopment.dev/docs/interact](https://sleeplessdevelopment.dev/docs/interact)
+**GitHub oficial:** [Sleepless-Development/sleepless_interact](https://github.com/Sleepless-Development/sleepless_interact) · [Descargar ZIP](https://github.com/Sleepless-Development/sleepless_interact/releases/latest/download/sleepless_interact.zip) · [Docs](https://sleeplessdevelopment.dev/docs/interact)
 {% endhint %}
 
-{% hint style="info" %}
-**Apartados:** [Exports y compatibilidad](exports.md)
-{% endhint %}
+## Apartados
 
-## Características principales
-
-* **Compatibilidad universal:** intercepta exports de `ox_target`, `qtarget`, `qb-target` e `interact`.
-* **Frameworks:** `esx`, `nd`, `ox`, `qb`, `qbx`.
-* **11 temas visuales:** `spdrx` (por defecto, `#ad1113`), `legacy`, `modern`, `minimal`, `light`, `retro`, `cyber`, `vice`, `kawaii`, `industrial`, `fantasy`.
-* **38 indicadores a distancia:** `ripple` (por defecto), `atom`, `pulse`, `sonar`, `ring`, `orbit`, `dial`, etc.
-* **Extras:** LOS con tolerancia para ATMs de pared (`losShellDepth = 2.0`), menú compacto desplegable, `holdTime`, cooldowns y puertas de vehículo por defecto.
-
-## Instalación
-
-```cfg
-ensure ox_lib
-ensure sleepless_interact   # NO ejecutes ox_target ni qtarget al mismo tiempo
-
-# Convars opcionales de acento
-setr sleepless:ui:primary "#31a4fc"
-setr sleepless_interact:ui:primary "#ad1113"
-```
-
-## Configuración (`client/modules/config.lua`)
-
-| Opción | Tipo | Por defecto | Descripción |
-| :--- | :--- | :--- | :--- |
-| `maxInteractDistance` / `maxIndicators` | `number` / `int` | `5.9` / `8` | Distancia y máximo de indicadores |
-| `requireLookAt` / `lookRadius` | `bool` / `number` | `true` / `0.05` | Exige mirar al objetivo |
-| `requireLos` | `bool` | `true` | Oculta opciones detrás de paredes |
-| `theme` / `indicator` | `string` | `'spdrx'` / `'ripple'` | Tema e indicador |
-| `compactOptions` | `bool` | `true` | Fila única desplegable |
-| `defaultInteractKey` | `string` | `'E'` | Tecla de interacción |
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Instalación</strong></td><td>Dependencias, orden en <code>server.cfg</code> y base de datos.</td><td><a href="installation.md">installation.md</a></td></tr>
+    <tr><td><strong>Guía de funciones</strong></td><td>Módulos, mecánicas y todo lo que incluye el script.</td><td><a href="features.md">features.md</a></td></tr>
+    <tr><td><strong>Configuración</strong></td><td>Opciones clave, tipos y valores por defecto.</td><td><a href="configuration.md">configuration.md</a></td></tr>
+    <tr><td><strong>Comandos y permisos</strong></td><td>Comandos, teclas, ACE, trabajos y rangos.</td><td><a href="commands.md">commands.md</a></td></tr>
+    <tr><td><strong>Exports y eventos</strong></td><td>API cliente/servidor, callbacks y eventos.</td><td><a href="exports.md">exports.md</a></td></tr>
+    <tr><td><strong>Solución de problemas</strong></td><td>Avisos reales, compatibilidad y fixes rápidos.</td><td><a href="troubleshooting.md">troubleshooting.md</a></td></tr>
+  </tbody>
+</table>

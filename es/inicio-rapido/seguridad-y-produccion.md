@@ -1,5 +1,6 @@
 ---
 description: "Revisión crítica antes de abrir tu servidor en producción: webhooks, permisos, debug y hallazgos detectados en el código."
+icon: shield-halved
 ---
 
 # Checklist de seguridad y producción

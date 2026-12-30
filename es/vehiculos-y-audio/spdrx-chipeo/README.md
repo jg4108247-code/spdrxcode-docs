@@ -1,62 +1,32 @@
 ---
-description: "Audio vehicular táctico (Chipeo) con EQ de 6 bandas, USBs persistentes, 19 props montables, muros hidráulicos, LEDs RGB y Medusas con cable 3D."
+description: "Audio vehicular táctico con EQ paramétrico de 6 bandas, USBs persistentes, 19 props montables, muros hidráulicos, LEDs RGB y Medusas con cable 3D."
+icon: volume-high
 ---
 
 # `spdrx_chipeo`
 
-**Categoría:** Vehículos y Audio · **Versión:** `1.0.0` · **Autor:** Spdrx Group  
-**Frameworks:** `Qbox` `QBCore` `ESX` `Standalone` · **Inventario:** `ox_inventory` · **Locales:** `es`, `en`
+**Versión:** `1.0.0` · **Autor:** Spdrx Group · **Frameworks:** Qbox · QBCore · ESX · Standalone
 
-{% hint style="success" %}
-**Apartados de este script:** [Dependencias (`spdrx_chipeo_assets`)](dependencias.md) · [Ítems (28)](items.md) · [Exports y eventos](exports.md)
-{% endhint %}
+Audio vehicular táctico con EQ paramétrico de 6 bandas, USBs persistentes, 19 props montables, muros hidráulicos, LEDs RGB y Medusas con cable 3D.
 
-## Características principales
+## Apartados
 
-* **Consola vehicular persistente (`spdrx_chipeo`):** ligada por matrícula en MySQL.
-* **Audio YouTube y enlaces directos:** `.mp3`, `.ogg`, `.wav`, `.m4a`, `.aac`, `.flac`, `.opus`, `.webm` con DSP en tiempo real; `Config.AudioProxyUrl` opcional habilita Web Audio DSP también en YouTube.
-* **EQ paramétrico de 6 bandas:** `60`, `170`, `350`, `1k`, `3.5k`, `10k Hz` (`-12` a `+12 dB`), 9 presets integrados + 5 slots (`P1`–`P5`).
-* **Bass Engine:** gain, LPF, slope (`12/24 dB`), subsonic, punch, boostFreq, warmth, fase (`0/180°`), modos (`normal`/`deep`/`punch`/`competition`), limitador, saturación WaveShaper y vibración de cámara FFT.
-* **Acústica espacial:** `32.0m` base (hasta `75.0m` con equipo), amortiguación por ventanas/puertas/maletero/techo y lowpass/reverb por distancia.
-* **Bibliotecas USB físicas:** `spdrx_usb_128` (28 pistas), `spdrx_usb_512` (110 pistas), `spdrx_usb_1tb` (250 pistas).
-* **19 props 3D montables (máx. 8/vehículo):** FreeCam, **7 muros hidráulicos animados**, **recoloración TXD en vivo** (`spdrx_monaa2/3/4`) y **tiras LED RGB direccionables** (8 efectos).
-* **Medusas, La Chukiada y Neverita:** cable Speakon 3D al vehículo (`20m` máx.) y Neverita enlazada a una Medusa (`12m` máx.).
-* **Panel del vehículo:** motor, luces, interior, neón, seguros, intermitentes, puertas, ventanas y extras (0–20).
-
-## Requisitos e instalación
-
-{% code title="server.cfg" %}
-```cfg
-ensure ox_lib
-ensure oxmysql
-ensure ox_inventory
-ensure spdrx_chipeo_assets    # Ver apartado Dependencias
-ensure spdrx_chipeo
-
-add_ace group.admin spdrx.chipeo.admin allow
-```
-{% endcode %}
-
-1. **Dependencia obligatoria de modelos:** revisa **[Dependencias (`spdrx_chipeo_assets`)](dependencias.md)**.
-2. **Base de datos:** las 3 tablas se auto-crean al iniciar (`sql/install.sql` opcional): `spdrx_chipeo_vehicles`, `spdrx_chipeo_usbs`, `spdrx_chipeo_tracks`.
-3. **Ítems (28):** consulta **[Ítems (28)](items.md)**.
-
-## Configuración clave (`shared/config.lua` y `server/sv_config.lua`)
-
-| Opción | Tipo | Por defecto | Descripción |
-| :--- | :--- | :--- | :--- |
-| `Config.OpenKey` / `OpenCommand` | `string` | `'F4'` / `'chipeo'` | Tecla y comando de consola |
-| `Config.MaxDistanceBase` / `WithProps` | `float` | `32.0` / `75.0` | Radio base y máximo (m) |
-| `Config.MaxPropsPerVehicle` | `int` | `8` | Tope de props por vehículo |
-| `Config.MedusaMaxCableDistance` | `float` | `20.0` | Cable máximo Medusa → vehículo |
-| `Config.MedusaInteract` | `string` | `'auto'` | `'auto'`, `'ox_target'`, `'sleepless_interact'`, `'textui'` |
-| `Config.NeveraMaxCableDistance` | `float` | `12.0` | Cable máximo Neverita → Medusa |
-| `Config.AudioProxyUrl` | `string` | `''` | Proxy CORS opcional para DSP en YouTube |
-| `ServerConfig.AdminAce` | `string` | `'spdrx.chipeo.admin'` | Permiso ACE para `/installchipeo` |
-
-## Comandos y teclas
-
-| Comando | Tecla | Acceso | Descripción |
-| :--- | :--- | :--- | :--- |
-| `/chipeo` | `F4` | Jugadores | Abre consola dentro de un vehículo instalado |
-| `/installchipeo` | — | Admin | Instala Chipeo gratis en el vehículo actual |
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Instalación</strong></td><td>Dependencias, orden en <code>server.cfg</code> y base de datos.</td><td><a href="installation.md">installation.md</a></td></tr>
+    <tr><td><strong>Guía de funciones</strong></td><td>Módulos, mecánicas y todo lo que incluye el script.</td><td><a href="features.md">features.md</a></td></tr>
+    <tr><td><strong>Configuración</strong></td><td>Opciones clave, tipos y valores por defecto.</td><td><a href="configuration.md">configuration.md</a></td></tr>
+    <tr><td><strong>Comandos y permisos</strong></td><td>Comandos, teclas, ACE, trabajos y rangos.</td><td><a href="commands.md">commands.md</a></td></tr>
+    <tr><td><strong>Dependencias (spdrx_chipeo_assets)</strong></td><td>Modelos, texturas y animaciones requeridas.</td><td><a href="dependencias.md">dependencias.md</a></td></tr>
+    <tr><td><strong>Ítems (28)</strong></td><td>Definiciones listas para copiar a tu inventario.</td><td><a href="items.md">items.md</a></td></tr>
+    <tr><td><strong>Exports y eventos</strong></td><td>API cliente/servidor, callbacks y eventos.</td><td><a href="exports.md">exports.md</a></td></tr>
+    <tr><td><strong>Solución de problemas</strong></td><td>Avisos reales, compatibilidad y fixes rápidos.</td><td><a href="troubleshooting.md">troubleshooting.md</a></td></tr>
+  </tbody>
+</table>

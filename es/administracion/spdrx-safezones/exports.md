@@ -1,5 +1,6 @@
 ---
 description: "Exports de cliente/servidor y callbacks de spdrx_safezones."
+icon: code
 ---
 
 # Exports y eventos de `spdrx_safezones`

@@ -1,5 +1,6 @@
 ---
 description: "All 28 spdrx_chipeo items (4 base, 5 portable, and 19 vehicle props) ready for ox_inventory and ESX SQL."
+icon: box-open
 ---
 
 # `spdrx_chipeo` Items (28)

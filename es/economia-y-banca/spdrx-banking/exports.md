@@ -1,5 +1,6 @@
 ---
 description: "Exports de cliente/servidor, callbacks y puente de lb-phone de spdrx_banking."
+icon: code
 ---
 
 # Exports y callbacks de `spdrx_banking`

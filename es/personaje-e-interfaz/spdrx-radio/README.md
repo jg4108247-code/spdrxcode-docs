@@ -1,41 +1,30 @@
 ---
-description: "Radio táctica con pma-voice, panel NUI, bolita GPS, contorno corporal nativo, blips de frecuencia, pings tácticos y animaciones."
+description: "Radio táctica pma-voice con panel NUI, bolita GPS, contorno corporal nativo, blips de frecuencia, pings tácticos y animaciones."
+icon: tower-broadcast
 ---
 
 # `spdrx_radio`
 
-**Categoría:** Personaje, Interfaz y Comunicación · **Versión:** `2.0.0` · **Autor:** Code Network  
-**Dependencias:** `qb-core` (compat `Qbox`), `ox_lib`, `pma-voice` · **Idioma UI:** Español
+**Versión:** `2.0.0` · **Autor:** Code Network · **Frameworks:** QBCore (compat Qbox)
 
-{% hint style="success" %}
-**Apartados de este script:** [Exports y eventos](exports.md)
-{% endhint %}
+Radio táctica pma-voice con panel NUI, bolita GPS, contorno corporal nativo, blips de frecuencia, pings tácticos y animaciones.
 
-{% hint style="warning" %}
-`server/canales.lua` no está cargado en `fxmanifest.lua`, por lo que actualmente **no hay restricción de canales por trabajo**, y los comandos `/test*` están abiertos a todos.
-{% endhint %}
+## Apartados
 
-## Características principales
-
-* **Canales y volumen (`pma-voice`):** indicativo editable (`callsign`, máx. 20 caracteres, KVP), indicador de voz y volumen (`0–100`).
-* **Bolita GPS y contorno nativo:** punto sobre la cabeza (`50m`) y contorno `SetEntityDrawOutline` (`250m`, `#FCB616`). Se desactiva durante `inDuel`.
-* **Blips de frecuencia en mapa:** sync cada `1500ms`, parpadea y escala `1.3x` al hablar.
-* **Ping táctico (`MOUSE_MIDDLE` / `/ping`):** raycast `250m` (`3500m` apuntando), marcador 3D y blip por `60s`.
-* **Animaciones y prop (`prop_cs_hand_radio`):** 3 presets (`radio1`, `radio2`, `radio3`).
-
-## Instalación y comandos
-
-```cfg
-ensure qb-core
-ensure ox_lib
-ensure pma-voice
-ensure spdrx_radio
-```
-
-| Comando / Tecla | Descripción |
-| :--- | :--- |
-| `/radio` | Abre el panel NUI |
-| `/gps`, `/puntico`, `/bolita` | Activa/desactiva bolita y contorno |
-| `/radioping`, `/marcar`, `/ping` (`MOUSE_MIDDLE`) | Ping táctico |
-| `/removemarcador`, `/borrarmarcador`, `/quitarping` | Borra pings |
-| `/testbot`, `/testoutline`, `/testnativeoutline`, `/outlinemode`, `/radiodebug` | Debug *(restringir en producción)* |
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Instalación</strong></td><td>Dependencias, orden en <code>server.cfg</code> y base de datos.</td><td><a href="installation.md">installation.md</a></td></tr>
+    <tr><td><strong>Guía de funciones</strong></td><td>Módulos, mecánicas y todo lo que incluye el script.</td><td><a href="features.md">features.md</a></td></tr>
+    <tr><td><strong>Configuración</strong></td><td>Opciones clave, tipos y valores por defecto.</td><td><a href="configuration.md">configuration.md</a></td></tr>
+    <tr><td><strong>Comandos y permisos</strong></td><td>Comandos, teclas, ACE, trabajos y rangos.</td><td><a href="commands.md">commands.md</a></td></tr>
+    <tr><td><strong>Exports y eventos</strong></td><td>API cliente/servidor, callbacks y eventos.</td><td><a href="exports.md">exports.md</a></td></tr>
+    <tr><td><strong>Solución de problemas</strong></td><td>Avisos reales, compatibilidad y fixes rápidos.</td><td><a href="troubleshooting.md">troubleshooting.md</a></td></tr>
+  </tbody>
+</table>

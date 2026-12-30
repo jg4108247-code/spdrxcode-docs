@@ -1,5 +1,6 @@
 ---
 description: "Client/server exports and commands for Codeutils."
+icon: code
 ---
 
 # `Codeutils` Exports & Events

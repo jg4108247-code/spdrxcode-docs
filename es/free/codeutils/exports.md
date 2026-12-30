@@ -1,5 +1,6 @@
 ---
 description: "Exports de cliente/servidor y eventos públicos de Codeutils."
+icon: code
 ---
 
 # Exports y eventos de `Codeutils`

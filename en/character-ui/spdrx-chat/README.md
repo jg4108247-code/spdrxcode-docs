@@ -1,30 +1,30 @@
 ---
 description: "RP chat replacement with 3D head bubbles, typing FX, /org channel, and automatic ox_inventory /me hooks."
+icon: comments
 ---
 
 # `spdrx_chat`
 
-**Category:** Character, UI & Comms · **Version:** `1.0.0` · **Author:** Spdrx Group  
-**Frameworks:** `Qbox` `QBCore` `ESX` `OX` `Standalone` · **Replaces:** `chat` (`provide 'chat'`)
+**Version:** `1.0.0` · **Author:** Spdrx Group · **Frameworks:** Qbox · QBCore · ESX · OX · Standalone
 
-{% hint style="success" %}
-**Sections for this script:** [Exports & Events](exports.md)
-{% endhint %}
+RP chat replacement with 3D head bubbles, typing FX, /org channel, and automatic ox_inventory /me hooks.
 
-## Core Features
+## Sections
 
-* **Routing-bucket-aware RP channels:** `ic`, `ooc`, `me`, `do`, `org` (`/gchat` via `op-crime`).
-* **3D Head Bubbles & Typing FX:** anchored to `SKEL_Head` (`31086`), LOS checks, up to 5 queued bubbles, and `codeChatTyping` statebag.
-* **Automatic `ox_inventory` `/me`:** `swapItems` hook on drop/give.
-* **Customizable NUI (`localStorage`):** dark/light theme, draggable position, scale/opacity, `@mention` autocomplete, `/` command palette, and history.
-* **Note:** `/dice` card rendering exists in `ui/script.js`, but no server command handler is registered.
-
-## Installation & Commands
-
-```cfg
-# Stop or remove default `chat`
-ensure spdrx_chat
-```
-
-* **Keybind:** `T` (`codechat_open`)
-* **Commands:** `/me`, `/do`, `/org` (`/gchat`), `/ic`, `/ooc`, `/clear`
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Installation</strong></td><td>Dependencies, <code>server.cfg</code> order, and database setup.</td><td><a href="installation.md">installation.md</a></td></tr>
+    <tr><td><strong>Features guide</strong></td><td>Modules, mechanics, and everything included.</td><td><a href="features.md">features.md</a></td></tr>
+    <tr><td><strong>Configuration</strong></td><td>Key config options, types, and defaults.</td><td><a href="configuration.md">configuration.md</a></td></tr>
+    <tr><td><strong>Commands & permissions</strong></td><td>Commands, keybinds, ACE, jobs, and ranks.</td><td><a href="commands.md">commands.md</a></td></tr>
+    <tr><td><strong>Exports & events</strong></td><td>Client/server API, callbacks, and events.</td><td><a href="exports.md">exports.md</a></td></tr>
+    <tr><td><strong>Troubleshooting</strong></td><td>Verified gotchas, compatibility notes, and quick fixes.</td><td><a href="troubleshooting.md">troubleshooting.md</a></td></tr>
+  </tbody>
+</table>

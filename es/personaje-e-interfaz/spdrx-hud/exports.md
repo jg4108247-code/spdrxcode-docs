@@ -1,5 +1,6 @@
 ---
 description: "Exports de cliente/servidor, marcadores 3D y eventos de spdrx_hud."
+icon: code
 ---
 
 # Exports y eventos de `spdrx_hud`

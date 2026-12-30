@@ -1,5 +1,6 @@
 ---
 description: "Client/server exports and events for spdrx_anuncios."
+icon: code
 ---
 
 # `spdrx_anuncios` Exports & Events

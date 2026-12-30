@@ -1,45 +1,30 @@
 ---
-description: "Recurso gratuito de utilidades centralizadas multi-framework (Qbox, QBCore, ESX, standalone) requerido por spdrx_hud."
+description: "Recurso gratuito de utilidades centralizadas multi-framework (wrappers, DUI 3D, desconexión 3D, mundo y acciones RP). Requerido por spdrx_hud."
+icon: toolbox
 ---
 
-# `Codeutils`
+# `codeutils`
 
-**Categoría:** Free (Recursos Gratuitos) · **Versión:** `1.1.0` · **Autor:** Code  
-**Frameworks:** `Qbox` `QBCore` `ESX` `Standalone` · **Requerido por:** `spdrx_hud`
+**Versión:** `1.1.0` · **Autor:** Code · **Frameworks:** Qbox · QBCore · ESX · Standalone
 
-{% hint style="success" %}
-**Apartados de este recurso:** [Exports y eventos](exports.md)
-{% endhint %}
+Recurso gratuito de utilidades centralizadas multi-framework (wrappers, DUI 3D, desconexión 3D, mundo y acciones RP). Requerido por spdrx_hud.
 
-## Características principales
+## Apartados
 
-* **Wrappers multi-framework:** `qbx_core`, `qb-core`, `es_extended` y `standalone` (incluye shim `GetESX()` en cliente).
-* **Anti-StateBag Overflow:** detecta claves/valores `>= 131072` bytes y desconecta al cliente.
-* **Indicador 3D de desconexión** (opcional con webhook Discord `disconnect`).
-* **DUI 3D (`dui3d.lua`):** renderiza NUI locales en el mundo (`1920x1080`, `DrawSpritePoly`).
-* **Ajustes de mundo (`mundo.lua`):** silencia audio ambiente/Vanilla Unicorn/radios, quita cámara AFK, música de vuelo y casco automático de moto.
-* **Utilidades gameplay:** `/carry`, `/piggyback` (`H`), `/takehostage` (`G`/`H`), `/showid` (3D `30m`), desactivar culatazos, sin daño por choque en coches, densidad NPC en `0`, tijeras doradas (`useTijerasDoradas`) y `/giveveh` (QBCore `god`).
-
-## Instalación
-
-```cfg
-ensure ox_lib
-ensure oxmysql      # necesario solo para /giveveh en QBCore
-ensure Codeutils    # SIEMPRE antes de spdrx_hud
-```
-
-## Configuración (`shared/config.lua`)
-
-| Opción | Tipo | Por defecto | Descripción |
-| :--- | :--- | :--- | :--- |
-| `Config.Framework` | `string` | `'auto'` | `'auto'`, `'qbx'`, `'qb'`, `'esx'` |
-| `Config.AntiStateBagOverflow` | `bool` | `true` | Protección anti-overflow |
-| `Config.Disconnect.Radius` / `Timeout` | `float` / `int` | `70.0` / `60000` | Radio (m) y duración (ms) |
-| `Config.Mundo.silenciarAmbiente` | `bool` | `true` | Silencia escenas y radios |
-| `Config.Mundo.quitarCamaraReposo` | `bool` | `true` | Desactiva cámara AFK |
-| `Config.Mundo.desactivarRadioVehiculo` | `bool` | `true` | Desactiva radio del coche |
-| `Config.Mundo.quitarCascoDeMoto` | `bool` | `true` | Desactiva casco automático |
-
-{% hint style="warning" %}
-**Auditoría:** `Codeutils:server:revivePlayer` y `TakeHostage:*` no validan permisos/distancia en servidor. Además `cl_npc.lua`, `cl_carry.lua` y `cl_takehostage.lua` ejecutan bucles `Wait(0)` continuos.
-{% endhint %}
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Instalación</strong></td><td>Dependencias, orden en <code>server.cfg</code> y base de datos.</td><td><a href="installation.md">installation.md</a></td></tr>
+    <tr><td><strong>Guía de funciones</strong></td><td>Módulos, mecánicas y todo lo que incluye el script.</td><td><a href="features.md">features.md</a></td></tr>
+    <tr><td><strong>Configuración</strong></td><td>Opciones clave, tipos y valores por defecto.</td><td><a href="configuration.md">configuration.md</a></td></tr>
+    <tr><td><strong>Comandos y permisos</strong></td><td>Comandos, teclas, ACE, trabajos y rangos.</td><td><a href="commands.md">commands.md</a></td></tr>
+    <tr><td><strong>Exports y eventos</strong></td><td>API cliente/servidor, callbacks y eventos.</td><td><a href="exports.md">exports.md</a></td></tr>
+    <tr><td><strong>Solución de problemas</strong></td><td>Avisos reales, compatibilidad y fixes rápidos.</td><td><a href="troubleshooting.md">troubleshooting.md</a></td></tr>
+  </tbody>
+</table>

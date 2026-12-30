@@ -1,5 +1,6 @@
 ---
 description: "Los 28 ítems de spdrx_chipeo (4 base, 5 portátiles y 19 equipos vehiculares) listos para ox_inventory y ESX SQL."
+icon: box-open
 ---
 
 # Ítems de `spdrx_chipeo` (28)

@@ -1,5 +1,6 @@
 ---
 description: "Usable clothes item and illenium-appearance, qb-clothing, and esx_skin compatibility for spdrx_appearance."
+icon: box-open
 ---
 
 # `spdrx_appearance` Items & Compatibility

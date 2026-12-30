@@ -1,5 +1,6 @@
 ---
 description: "Required asset pack spdrx_chipeo_assets: 25 3D models (.ydr/.ytd) and 9 hydraulic animation dicts (.ycd) for spdrx_chipeo."
+icon: puzzle-piece
 ---
 
 # Dependencies — `spdrx_chipeo_assets`

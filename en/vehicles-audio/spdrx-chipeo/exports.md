@@ -1,5 +1,6 @@
 ---
 description: "Server exports (ox_inventory), callbacks, events, and garage stop-audio hook for spdrx_chipeo."
+icon: code
 ---
 
 # `spdrx_chipeo` Exports & Events

@@ -1,41 +1,30 @@
 ---
-description: "Unified loading screen and multicharacter for Qbox (qbx_core) with fast prefetching, preset scenes, and Discord role slots."
+description: "Unified loading screen & multicharacter for Qbox (qbx_core) with fast prefetching, preset scenes, and Discord role slots."
+icon: users
 ---
 
 # `spdrx_multi`
 
-**Category:** Character, UI & Comms · **Version:** `5.2.0-qbox` · **Author:** Spdrx (Qbox Edition)  
-**Framework:** `Qbox` (`qbx_core`) · **Replaces:** `qb-multicharacter`, `qbx_multicharacter` · **Locales (7):** `de`, `en`, `es`, `fr`, `pt`, `tr`, `zh`
+**Version:** `5.2.0-qbox` · **Author:** Spdrx (Qbox Edition) · **Frameworks:** Qbox
 
-{% hint style="success" %}
-**Sections for this script:** [Config & Events](events.md)
-{% endhint %}
+Unified loading screen & multicharacter for Qbox (qbx_core) with fast prefetching, preset scenes, and Discord role slots.
 
-## Core Features
+## Sections
 
-* **Unified loading screen + handover:** background (`youtube`/`video`/`image`), music (`Space` toggle), precaching, and `START` gate.
-* **Character selector:** prefetches during loading, 5 preset scenes (`config/coords.lua`), posture (`side`/`front`), primary vehicle showcase, tenure, cash/bank, job, and playtime.
-* **Discord role slots:** when `slots.discordRoles` has entries, queries Discord API v10 (`defaultSlot + highestExtra`).
-* **Registration & safe deletion:** validates name, DOB, height, and backstory; transactional deletion across `config/tablelist.lua`.
-* **Routing buckets & anti-exploit:** isolates selecting players in bucket `src + 1000` and kicks unauthorized requests.
-
-## Installation
-
-```cfg
-ensure ox_lib
-ensure oxmysql
-ensure qbx_core
-ensure spdrx_multi
-
-# Optional convars
-setr spdrx:NewPlayerApartmentInsideStart "false"
-set spdrx:DISCORD_GUILD_ID "YOUR_GUILD_ID"
-set spdrx:DISCORD_BOT_TOKEN "YOUR_BOT_TOKEN"
-```
-
-* Disable `qbx_multicharacter` / `qb-multicharacter`. No custom SQL required.
-* **Commands:** `/relog` (`/logout`), `/getbucketCheck` (`group.admin`), `Space` key on loading screen.
-
-{% hint style="warning" %}
-Keep `loadscreen_manual_shutdown 'yes'` intact in `fxmanifest.lua`.
-{% endhint %}
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Installation</strong></td><td>Dependencies, <code>server.cfg</code> order, and database setup.</td><td><a href="installation.md">installation.md</a></td></tr>
+    <tr><td><strong>Features guide</strong></td><td>Modules, mechanics, and everything included.</td><td><a href="features.md">features.md</a></td></tr>
+    <tr><td><strong>Configuration</strong></td><td>Key config options, types, and defaults.</td><td><a href="configuration.md">configuration.md</a></td></tr>
+    <tr><td><strong>Commands & permissions</strong></td><td>Commands, keybinds, ACE, jobs, and ranks.</td><td><a href="commands.md">commands.md</a></td></tr>
+    <tr><td><strong>Exports & events</strong></td><td>Client/server API, callbacks, and events.</td><td><a href="exports.md">exports.md</a></td></tr>
+    <tr><td><strong>Troubleshooting</strong></td><td>Verified gotchas, compatibility notes, and quick fixes.</td><td><a href="troubleshooting.md">troubleshooting.md</a></td></tr>
+  </tbody>
+</table>

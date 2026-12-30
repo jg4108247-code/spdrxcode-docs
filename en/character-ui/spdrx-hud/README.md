@@ -1,31 +1,30 @@
 ---
 description: "Dual HUD (clasico / g6) with speedometer, aircraft telemetry, /settings editor, automatic weapon icons, and 3D sprite markers."
+icon: gauge-high
 ---
 
 # `spdrx_hud`
 
-**Category:** Character, UI & Comms · **Version:** `3.0.2` · **Author:** Code  
-**Frameworks:** `Qbox` `QBCore` `ESX` `Standalone` (via [`Codeutils`](../../free/codeutils/README.md)) · **Namespace:** `CodeHUD` / `Codehud`
+**Version:** `3.0.2` · **Author:** Code · **Frameworks:** Qbox · QBCore · ESX · Standalone
 
-{% hint style="success" %}
-**Sections for this script:** [Exports & Events](exports.md)
-{% endhint %}
+Dual HUD (clasico / g6) with speedometer, aircraft telemetry, /settings editor, automatic weapon icons, and 3D sprite markers.
 
-## Core Features
+## Sections
 
-* **Two UI styles:** `clasico` and `g6` (KVP `estilo_ui`).
-* **Full telemetry:** health, armor, hunger, thirst, stamina, oxygen, nitro/engine, speedometer, aircraft telemetry (altitude, AGL, pitch, roll, heading, vSpeed, gear, rotor/tail), compass/streets, clock, ID, job, bank, radio, voice (`pma-voice` / `SaltyChat`), cinematic bars, and safe-zone indicator.
-* **40+ weapon icons (`weapons/`):** auto-resolved by model, hash, or base weapon (`_mk2`).
-* **3D marker sprites (`chapi_markers`):** types `2`, `20`, `21`, `23`–`30`.
-* **Smart auto-hide:** hides during `spdrx_multi`, `jg-mechanic`, duels (`inDuel`), and `hideHud`.
-
-## Installation
-
-```cfg
-ensure ox_lib
-ensure Codeutils    # Required before spdrx_hud
-ensure spdrx_hud
-```
-
-* **Commands:** `/settings`, `/hud`, `/map` (`/radar`), `/fixhud` (`/showhud`), `/fixminimapa` (`/fixmap`).
-* **Locale note:** `en.json` currently contains Spanish text values.
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Installation</strong></td><td>Dependencies, <code>server.cfg</code> order, and database setup.</td><td><a href="installation.md">installation.md</a></td></tr>
+    <tr><td><strong>Features guide</strong></td><td>Modules, mechanics, and everything included.</td><td><a href="features.md">features.md</a></td></tr>
+    <tr><td><strong>Configuration</strong></td><td>Key config options, types, and defaults.</td><td><a href="configuration.md">configuration.md</a></td></tr>
+    <tr><td><strong>Commands & permissions</strong></td><td>Commands, keybinds, ACE, jobs, and ranks.</td><td><a href="commands.md">commands.md</a></td></tr>
+    <tr><td><strong>Exports & events</strong></td><td>Client/server API, callbacks, and events.</td><td><a href="exports.md">exports.md</a></td></tr>
+    <tr><td><strong>Troubleshooting</strong></td><td>Verified gotchas, compatibility notes, and quick fixes.</td><td><a href="troubleshooting.md">troubleshooting.md</a></td></tr>
+  </tbody>
+</table>

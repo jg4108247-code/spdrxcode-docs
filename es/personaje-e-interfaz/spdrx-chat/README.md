@@ -1,30 +1,30 @@
 ---
-description: "Sistema de chat RP que reemplaza chat nativo con burbujas 3D, efecto de escritura, /org y /me automático en ox_inventory."
+description: "Reemplazo del chat nativo con burbujas 3D sobre la cabeza, efecto de escritura, /org y /me automático en ox_inventory."
+icon: comments
 ---
 
 # `spdrx_chat`
 
-**Categoría:** Personaje, Interfaz y Comunicación · **Versión:** `1.0.0` · **Autor:** Spdrx Group  
-**Frameworks:** `Qbox` `QBCore` `ESX` `OX` `Standalone` · **Reemplaza:** `chat` (`provide 'chat'`)
+**Versión:** `1.0.0` · **Autor:** Spdrx Group · **Frameworks:** Qbox · QBCore · ESX · OX · Standalone
 
-{% hint style="success" %}
-**Apartados de este script:** [Exports y eventos](exports.md)
-{% endhint %}
+Reemplazo del chat nativo con burbujas 3D sobre la cabeza, efecto de escritura, /org y /me automático en ox_inventory.
 
-## Características principales
+## Apartados
 
-* **Canales RP con filtro por routing bucket:** `ic`, `ooc`, `me`, `do`, `org` (`/gchat` vía `op-crime`).
-* **Burbujas 3D y efecto de escritura:** sobre `SKEL_Head` (`31086`), comprobación LOS, cola de hasta 5 burbujas y statebag `codeChatTyping`.
-* **`/me` automático en `ox_inventory`:** hook `swapItems` al tirar al suelo o entregar ítems.
-* **UI personalizable (`localStorage`):** temas oscuro/claro, posición arrastrable, escala/opacidad, menciones `@jugador`, paleta `/` e historial.
-* **Nota:** la UI tiene renderizado de `/dice`, pero actualmente no existe un comando `/dice` registrado en servidor.
-
-## Instalación y comandos
-
-```cfg
-# Detén o elimina `chat`
-ensure spdrx_chat
-```
-
-* **Tecla:** `T` (`codechat_open`)
-* **Comandos:** `/me`, `/do`, `/org` (`/gchat`), `/ic`, `/ooc`, `/clear`
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Instalación</strong></td><td>Dependencias, orden en <code>server.cfg</code> y base de datos.</td><td><a href="installation.md">installation.md</a></td></tr>
+    <tr><td><strong>Guía de funciones</strong></td><td>Módulos, mecánicas y todo lo que incluye el script.</td><td><a href="features.md">features.md</a></td></tr>
+    <tr><td><strong>Configuración</strong></td><td>Opciones clave, tipos y valores por defecto.</td><td><a href="configuration.md">configuration.md</a></td></tr>
+    <tr><td><strong>Comandos y permisos</strong></td><td>Comandos, teclas, ACE, trabajos y rangos.</td><td><a href="commands.md">commands.md</a></td></tr>
+    <tr><td><strong>Exports y eventos</strong></td><td>API cliente/servidor, callbacks y eventos.</td><td><a href="exports.md">exports.md</a></td></tr>
+    <tr><td><strong>Solución de problemas</strong></td><td>Avisos reales, compatibilidad y fixes rápidos.</td><td><a href="troubleshooting.md">troubleshooting.md</a></td></tr>
+  </tbody>
+</table>

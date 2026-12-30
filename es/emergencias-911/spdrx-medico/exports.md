@@ -1,5 +1,6 @@
 ---
 description: "Exports cliente/servidor, callbacks y eventos principales de spdrx_medico."
+icon: code
 ---
 
 # Exports y eventos de `spdrx_medico`

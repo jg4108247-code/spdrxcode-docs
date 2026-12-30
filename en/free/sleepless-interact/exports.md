@@ -1,5 +1,6 @@
 ---
 description: "Client exports, target compatibility mappings, and debug commands for sleepless_interact."
+icon: code
 ---
 
 # `sleepless_interact` Exports & Compatibility

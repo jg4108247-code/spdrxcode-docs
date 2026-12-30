@@ -1,45 +1,30 @@
 ---
-description: "Free centralized multi-framework utility resource (Qbox, QBCore, ESX, standalone) required by spdrx_hud."
+description: "Free centralized multi-framework utility resource (wrappers, 3D DUI, 3D disconnects, world tweaks, and RP actions). Required by spdrx_hud."
+icon: toolbox
 ---
 
-# `Codeutils`
+# `codeutils`
 
-**Category:** Free Resources · **Version:** `1.1.0` · **Author:** Code  
-**Frameworks:** `Qbox` `QBCore` `ESX` `Standalone` · **Required by:** `spdrx_hud`
+**Version:** `1.1.0` · **Author:** Code · **Frameworks:** Qbox · QBCore · ESX · Standalone
 
-{% hint style="success" %}
-**Sections for this resource:** [Exports & Events](exports.md)
-{% endhint %}
+Free centralized multi-framework utility resource (wrappers, 3D DUI, 3D disconnects, world tweaks, and RP actions). Required by spdrx_hud.
 
-## Core Features
+## Sections
 
-* **Multi-framework wrappers:** `qbx_core`, `qb-core`, `es_extended`, and `standalone` (includes client `GetESX()` shim).
-* **Anti-StateBag Overflow:** drops clients sending key/value strings `>= 131072` bytes.
-* **3D Disconnect Indicator** (optional Discord `disconnect` webhook).
-* **3D DUI (`dui3d.lua`):** renders local NUI pages in world space (`1920x1080`, `DrawSpritePoly`).
-* **World tweaks (`mundo.lua`):** mutes ambient scenes/Vanilla Unicorn/radios, disables AFK camera, flight music, and auto motorcycle helmets.
-* **Gameplay utilities:** `/carry`, `/piggyback` (`H`), `/takehostage` (`G`/`H`), `/showid` (3D `30m`), disables melee pistol-whip, disables vehicle collision damage, zeroes NPC density, golden scissors (`useTijerasDoradas`), and `/giveveh` (QBCore `god`).
-
-## Installation
-
-```cfg
-ensure ox_lib
-ensure oxmysql      # required only for /giveveh on QBCore
-ensure Codeutils    # ALWAYS before spdrx_hud
-```
-
-## Configuration (`shared/config.lua`)
-
-| Option | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Config.Framework` | `string` | `'auto'` | `'auto'`, `'qbx'`, `'qb'`, `'esx'` |
-| `Config.AntiStateBagOverflow` | `bool` | `true` | Overflow guard |
-| `Config.Disconnect.Radius` / `Timeout` | `float` / `int` | `70.0` / `60000` | Radius (m) & lifetime (ms) |
-| `Config.Mundo.silenciarAmbiente` | `bool` | `true` | Mute ambient scenes & radios |
-| `Config.Mundo.quitarCamaraReposo` | `bool` | `true` | Disable AFK camera |
-| `Config.Mundo.desactivarRadioVehiculo` | `bool` | `true` | Disable vehicle radio |
-| `Config.Mundo.quitarCascoDeMoto` | `bool` | `true` | Disable auto helmet |
-
-{% hint style="warning" %}
-**Audit note:** `Codeutils:server:revivePlayer` and `TakeHostage:*` do not validate permissions/distance server-side. `cl_npc.lua`, `cl_carry.lua`, and `cl_takehostage.lua` also run continuous `Wait(0)` loops.
-{% endhint %}
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Installation</strong></td><td>Dependencies, <code>server.cfg</code> order, and database setup.</td><td><a href="installation.md">installation.md</a></td></tr>
+    <tr><td><strong>Features guide</strong></td><td>Modules, mechanics, and everything included.</td><td><a href="features.md">features.md</a></td></tr>
+    <tr><td><strong>Configuration</strong></td><td>Key config options, types, and defaults.</td><td><a href="configuration.md">configuration.md</a></td></tr>
+    <tr><td><strong>Commands & permissions</strong></td><td>Commands, keybinds, ACE, jobs, and ranks.</td><td><a href="commands.md">commands.md</a></td></tr>
+    <tr><td><strong>Exports & events</strong></td><td>Client/server API, callbacks, and events.</td><td><a href="exports.md">exports.md</a></td></tr>
+    <tr><td><strong>Troubleshooting</strong></td><td>Verified gotchas, compatibility notes, and quick fixes.</td><td><a href="troubleshooting.md">troubleshooting.md</a></td></tr>
+  </tbody>
+</table>

@@ -1,5 +1,6 @@
 ---
 description: General FAQ, documentation conventions, and support ticket guidelines.
+icon: circle-question
 ---
 
 # Support & FAQ

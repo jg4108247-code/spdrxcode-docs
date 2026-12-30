@@ -1,5 +1,6 @@
 ---
 description: "Exports de servidor (ox_inventory), callbacks, eventos y hook de garaje para spdrx_chipeo."
+icon: code
 ---
 
 # Exports y eventos de `spdrx_chipeo`
