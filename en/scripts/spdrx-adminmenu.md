@@ -1,5 +1,5 @@
 ---
-description: FiveM administration panel (ESX, QBCore, Qbox & standalone) with Duty Mode, reports, sanctions, RBAC roles, logs, and 11 action categories.
+description: "FiveM administration panel (ESX, QBCore, Qbox & standalone) with Duty Mode, reports, sanctions, RBAC roles, logs, and 11 action categories."
 ---
 
 # `spdrx_adminmenu`

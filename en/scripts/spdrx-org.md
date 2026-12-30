@@ -1,5 +1,5 @@
 ---
-description: Complete organization & gang system with tablet, turfs, 3D DUI graffiti, police raids, illegal workshop, contracts, diplomacy, bunker CCTV, and airdrops.
+description: "Complete organization & gang system with tablet, turfs, 3D DUI graffiti, police raids, illegal workshop, contracts, diplomacy, bunker CCTV, and airdrops."
 ---
 
 # `spdrx_org`

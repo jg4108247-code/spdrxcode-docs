@@ -1,5 +1,5 @@
 ---
-description: Revisión crítica antes de abrir tu servidor en producción: webhooks, permisos, debug y hallazgos detectados en el código.
+description: "Revisión crítica antes de abrir tu servidor en producción: webhooks, permisos, debug y hallazgos detectados en el código."
 ---
 
 # Checklist de seguridad y producción

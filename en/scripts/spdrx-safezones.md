@@ -1,5 +1,5 @@
 ---
-description: Safe & general zone panel for Qbox with MySQL persistence, FreeCam polygon creator, rules/exceptions, 26 sounds, and custom banners.
+description: "Safe & general zone panel for Qbox with MySQL persistence, FreeCam polygon creator, rules/exceptions, 26 sounds, and custom banners."
 ---
 
 # `spdrx_safezones`
