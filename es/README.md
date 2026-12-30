@@ -1,6 +1,6 @@
 ---
 description: "Centro oficial de documentación de Spdrx X Code Network para FiveM — guías, ítems, exports y recursos gratuitos organizados por categoría."
-cover: .gitbook/assets/spdrx-cover.webp
+cover: .gitbook/assets/spdrx-antigravity-cover.jpg
 coverY: 0
 layout:
   width: wide
